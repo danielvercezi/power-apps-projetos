@@ -1,0 +1,1920 @@
+Screens:
+  TelaProjetos:
+    Properties:
+      Fill: =RGBA(238, 241, 245, 1)
+      OnVisible: =Select(btnConfig)
+    Children:
+      - imgMenu:
+          Control: Image@2.2.3
+          Properties:
+            Height: =Parent.Height - 16
+            Image: |-
+              ="data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' width='" & Self.Width & "' height='" & Round(Self.Height, 0) & "'><rect x='.5' y='.5' width='" & (Self.Width - 1) & "' height='" & (Round(Self.Height, 0) - 1) & "' rx='14' fill='#F7F8FA' stroke='#E3E7ED'/><path d='M16 72.5h" & (Self.Width - 32) & "' stroke='#E3E7ED'/><rect x='19' y='17' width='38' height='38' rx='10' fill='#FFFFFF' stroke='#E3E7ED'/><image x='26' y='24' width='24' height='24' href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD4AAABACAYAAABC6cT1AAAACXBIWXMAAAAAAAAAAQCEeRdzAAAHEElEQVR4nN2beajVRRTHP/fdn5pKq5VpBS22SxvRHlGSlC20L39YKFlURCVCRaHtVlKSUkFqUkgbkf2VhSXtWRhkRStGWWiRj9TSynffvTHwPXCc5veub7vvd++BYX7L/OY33zlnzpw5c6Y0bNhwGkBtQEkpUA2ouvfhvqGU9VO9JQe2EoEsBGV9XF8AWhbYTvd8H2Cs0v7AaGAXlV0LXKRvSo3iftYPgA3AScD5wDjgUGBwzrfrJB0NpayP6jDAuwOTgCsF1lPVcbOk+wD4V2BLo8d61otv29TQAHhn4DZgiq69ArOxnuJqmwPdMDHvDXDjcqBrgHuAkbrvdGCD+KfIa3XT9A2lrBeg9wYWAGc4wOUcsCbmflqzfzd8fHcXuIlrAH0O8KzEOg+wcbUcgfsb+B1oBzYBnxRZ1EtKAeRU4BE9N2Ceao67ZYF7H1gGLAdWCbiNbaOGzvVZN0CHhj0I3KrrlMIy7od3nwPzgFeANXUUZCEtt7LEe6ZAGzhPNafMvgHuAl6M6jBR9mnALLqszvtBQAdwo6arSuIbm7ICkLuB+5zVlunaW3GFoKzOuw5ZXnPU+Li8cf8n4HKN4dioKSRlOc9Newd7+jn3LAX6I2ACsF4SUmjA9YCbUbFQZmg8ru1+KTA+GhZNQVnOs8Cxi4HzEqBtCvsUONN90zSgU8Bt/Ryez0qIeM0tLM5SJ3jztWmBlwXiJq2hY27btDVRRkhTiXcecOP2YAGPuW3T1uPAm80MOgZu3L5UCxAD6kX8N83nNKN45wE3K+pq/k8m4sF6+6vZuU20NKzKH3aiexZzO9jeTc/tFPAJ4qZXajZ9hWXo5mbV4nnAa8rHJ7wiZb03C65wruKeAi+Jw0OBo/XcO/7D9bfAZ60IvKbxPSoCbmL+rivf9GJuQGx8Hxi5fT2FhUhLUeau91PuvSGm4L5OvGsZ4KNyynRom6dlgY/IKbMR2NDKwEvRO9PowR38Dy1G2TaWG5DdjkYBr+WADfP7kFbjeuauw85GinYAdtQ4b+huR6OAr8kpM0gb+atbSeQzd/2Dcg/OFiuHyHXcUsCruv7OLUFjOl4e16KR7b6mqLMe8Jrj+FqJtU1l1gmnKi+SnW7mdY8oE8iy5usVcinb4sR68yDgGL0vF2BLyNpwrVzcNiSNYUERXydMSYWcKTeASwXck1V6hYAXYZxbG05QgFFMW+QwDcCTlCk3kVki2zxo8nihElzKM+RzK8q0tkmMsb0A4/gf9dqXKbel6Cpt4p8WLU/D9W4K7pldoJ0TCz4g8v/nxd4kpzNbl88X8JRo3a64l40F4brF1qQiM8rbCrxT+UvA/dpJMdEpOa7PklIpAtcHq21+aKJ2B3H3+wVbUWyrm2vpYeCJqCdNIkJ412Lg9QH0r5ukhen3R431sKzeQ++CiX2LhmUyVDSLKjSuPwVMk1fGuI7Lg6v5cG0eDoQfztoZ4uumiwHLBdwk4VHgMuBmZ3XW8oB7rk9T4I7nuhf5JbLo/h0g8F6EX5CHOFbIx8lfeDbwmrdBUuvxigosVrog2mBo0/2R2jwcp3mzkWLvO/p54MIugpJC9NVbuq/6ClJkIjFZW0ojI5G3njsZ+EDWU7sLBelPbW8dHNrychegUVsmSiq3sjjzgNuG/3oF9SyLgOMqCqbsSll277l6O/u4A6zOAPoAhZMdlQPaDJpgtn6Rksasix9V9MHbwA3S8nG4V1mdtKc2HWbKuuuIVn89XUxY7JxZZ6gtDwHD64B+TEo6Oe1mdX7coTJPSmNOT/zMYtxKMnAuAe4FFrnGtkVRjKloxlKUahHgCerUY3Vf6wL0Qmlz2x7rkbOxU42eoR/dEQXc+zxwdgzwjDphnsbh6hyue+Mo1Rm7atE0RTOI/SO1Du90oCe7+qs9BV5THn52p/bJ57ifpbgf0sEK9g1W4IfSEx8D3yt+ZnMEdoiA7iu9cTpwCrBToh2erCPKMlimunLV3rqXa678XHlrFqmhMXgvquHH2wlESDZ81mnNvF5lArjtVd/QBDB/dMuT/btDY39eJEV9Eq9ecwrvDVluT7tYt1QH+OACc2sN0nZV3paVdZh5gFKuMB8jv0LhKyudsq32xwmFDn23VrFukxS4O9o1Kh6DbTkSlNIVeUc6/CospD81i4REdw2ojJ5RxYFZKNM2LAqulzlLF52QUop5FB/oMRdZUJ4PAD+rnIl7Q04hVV0dGxSjPldHr64CjkgEB9Y7gOMlID7Qs0rhKAsULd2rsPCM3lPFNbBdmnW2TN1zZcuPldIqd7PeEPT/DvCq8tgwqgz0ScNa1AEVTWEhBdoLOExpjBTbCGl8BKhdU2Vwc38FfCkux+3tFeD+OltqHYBzTwcx/EUpzAbdJXMi9glgXKX9RX7cpY5Re+PFm6r+fZ+C9fQfbdcLowZ63l8AAAAASUVORK5CYII='/></svg>")
+            ImagePosition: =ImagePosition.Stretch
+            Width: =If(varMenuFechado, 76, 288)
+            X: =8
+            Y: =8
+      - lblApp:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(31, 41, 55, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Semibold
+            Height: =28
+            PaddingLeft: =0
+            Size: =15
+            Text: ="Gestão Projetos"
+            Visible: =!varMenuFechado
+            Width: =168
+            X: =78
+            Y: =22
+      - lblAppSub:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(107, 114, 128, 1)
+            Font: =Font.'Open Sans'
+            Height: =16
+            PaddingBottom: =0
+            PaddingLeft: =0
+            PaddingTop: =0
+            Size: =7.5
+            Text: ="GRUPOS E ATIVIDADES"
+            Visible: =!varMenuFechado
+            Width: =168
+            X: =78
+            Y: =48
+      - imgSeta:
+          Control: Image@2.2.3
+          Properties:
+            Height: =32
+            Image: |-
+              ="data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' fill='none' stroke='#6B7280' stroke-width='1.7' stroke-linejoin='round'><rect x='7' y='8.5' width='18' height='15' rx='3'/><path d='M" & If(varMenuFechado, "19", "13") & " 8.5v15'/></svg>")
+            ImagePosition: =ImagePosition.Stretch
+            Width: =32
+            X: =If(varMenuFechado, 30, 248)
+            Y: =If(varMenuFechado, 84, 28)
+      - btnSeta:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =RGBA(31, 41, 55, 1)
+            Fill: =RGBA(0, 0, 0, 0)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =32
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =RGBA(100, 116, 139, 0.12)
+            OnSelect: =Set(varMenuFechado, !varMenuFechado)
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =RGBA(100, 116, 139, 0.18)
+            RadiusBottomLeft: =9
+            RadiusBottomRight: =9
+            RadiusTopLeft: =9
+            RadiusTopRight: =9
+            Size: =11
+            Text: =""
+            Tooltip: =If(varMenuFechado, "Abrir menu", "Recolher menu")
+            Width: =32
+            X: =imgSeta.X
+            Y: =imgSeta.Y
+      - galNav:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            Height: =Parent.Height - Self.Y - 90
+            Items: |-
+              =Filter(Ungroup(Table({g: Table({Kind: "head", Nome: "PROJETOS", ID: 0, Tipo: "Projeto"})}, {g: ForAll(Filter(colProj, Tipo <> "Atividade") As p, {Kind: "item", Nome: p.Título, ID: p.ID, Tipo: "Projeto"})}, {g: Table({Kind: "add", Nome: "Adicionar Projeto", ID: 0, Tipo: "Projeto"})}, {g: Table({Kind: "head", Nome: "ATIVIDADES", ID: 0, Tipo: "Atividade"})}, {g: ForAll(Filter(colProj, Tipo = "Atividade") As q, {Kind: "item", Nome: q.Título, ID: q.ID, Tipo: "Atividade"})}, {g: Table({Kind: "add", Nome: "Adicionar Atividade", ID: 0, Tipo: "Atividade"})}, {g: Table({Kind: "head", Nome: "ADMINISTRAR", ID: 0, Tipo: "Acesso"}, {Kind: "cfg", Nome: "Dar acesso", ID: 0, Tipo: "Acesso"})}), g), !IsBlank(Kind) && (varEditor || (Kind <> "add" && Tipo <> "Acesso")))
+            ShowScrollbar: =false
+            TemplatePadding: =0
+            TemplateSize: =Max(32, Min(40, RoundDown(Self.Height / Max(1, CountRows(Self.AllItems)), 0)))
+            Width: =If(varMenuFechado, 76, 288)
+            X: =8
+            Y: =If(varMenuFechado, 122, 84)
+          Children:
+            - btnNav:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderThickness: =0
+                  Color: =RGBA(31, 41, 55, 1)
+                  Fill: =If(ThisItem.Kind = "item" && ThisItem.ID = varProjeto.ID, RGBA(17, 24, 39, 1), RGBA(0, 0, 0, 0))
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight - 2
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverColor: =Self.Color
+                  HoverFill: =If(ThisItem.Kind = "item" && ThisItem.ID = varProjeto.ID, RGBA(17, 24, 39, 1), RGBA(100, 116, 139, 0.12))
+                  OnSelect: |-
+                    =Set(varCfg, false); Set(varDel, ""); Switch(ThisItem.Kind, "item", Set(varProjeto, With({p: LookUp(colProj, ID = ThisItem.ID)}, If(IsBlank(p), LookUp('PRJ Projetos', ID = ThisItem.ID), Patch(p, {Título: ThisItem.Nome})))); Clear(colAbertas); Clear(colFechadas); Set(varSel, Blank()); Set(varEdit, ""); Set(varLocal, !IsBlank(varSync)); Select(btnRebuild); If(DateDiff(varSync, Now(), TimeUnit.Seconds) > 60, Select(btnRebuild)), "add", Set(varProjeto, Patch('PRJ Projetos', Defaults('PRJ Projetos'), {Título: If(ThisItem.Tipo = "Atividade", "Nova atividade", "Novo projeto"), Tipo: ThisItem.Tipo})); Refresh('PRJ Projetos'); Set(varSel, Blank()); Set(varEdit, ""); Select(btnRebuild), "cfg", Set(varCfg, true); Set(varCfgDel, Blank()); Set(varCfgBusy, true); IfError(ClearCollect(colAcesso, Filter(Ungroup(ForAll(Table(ParseJSON('Acessos-Listar'.Run("Projetos").lista).value) As g, {u: ForAll(Table(g.Value.Users) As x, {Nome: Text(x.Value.Title), Email: Lower(Text(x.Value.Email))})}), u), !IsBlank(Nome))), Notify("Não foi possível carregar a lista", NotificationType.Error)); Set(varCfgBusy, false))
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedFill: =RGBA(100, 116, 139, 0.18)
+                  RadiusBottomLeft: =9
+                  RadiusBottomRight: =9
+                  RadiusTopLeft: =9
+                  RadiusTopRight: =9
+                  Size: =11
+                  Text: =""
+                  Tooltip: =ThisItem.Nome
+                  Visible: =ThisItem.Kind <> "head"
+                  Width: =Parent.TemplateWidth - 24
+                  X: =12
+                  Y: =1
+            - imgNav:
+                Control: Image@2.2.3
+                Properties:
+                  Height: =22
+                  Image: |-
+                    ="data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='" & If(ThisItem.Kind = "item" && ThisItem.ID = varProjeto.ID, "#FFFFFF", "#6B7280") & "' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'>" & If(ThisItem.Kind = "head", If(varMenuFechado, "<path d='M2 12h20'/>", ""), ThisItem.Kind = "add", "<path d='M12 6v12M6 12h12'/>", ThisItem.Kind = "cfg", "<rect x='4.5' y='10.5' width='15' height='9.5' rx='2'/><path d='M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14v2.5'/>", varMenuFechado, "", ThisItem.Tipo = "Atividade", "<path d='M4 7.5l1.8 1.8L9 6M4 16.5l1.8 1.8L9 15M13 8h7M13 17h7'/>", "<rect x='3.5' y='5' width='11' height='3.6' rx='1.2'/><rect x='7.5' y='10.2' width='12' height='3.6' rx='1.2'/><rect x='5.5' y='15.4' width='9' height='3.6' rx='1.2'/>") & "</svg>")
+                  OnSelect: =Select(btnNav)
+                  Width: =22
+                  X: =27
+                  Y: =(Parent.TemplateHeight - 22) / 2
+            - lblNav:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =If(varMenuFechado, Align.Center, Align.Left)
+                  Color: =If(ThisItem.Kind = "head", RGBA(107, 114, 128, 1), ThisItem.Kind = "add", RGBA(17, 24, 39, 1), ThisItem.Kind = "item" && ThisItem.ID = varProjeto.ID, RGBA(255, 255, 255, 1), RGBA(31, 41, 55, 1))
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight - Self.Y
+                  OnSelect: =Select(btnNav)
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  Size: =If(ThisItem.Kind = "head", 8.5, varMenuFechado, 10, 11)
+                  Text: |-
+                    =If(varMenuFechado, With({t: Filter(Split(Trim(ThisItem.Nome), " "), Len(Value) > 3)}, Upper(If(CountRows(t) > 1, Left(First(t).Value, 1) & Left(Last(FirstN(t, 2)).Value, 1), Left(ThisItem.Nome, 3)))), ThisItem.Nome)
+                  Visible: =!varMenuFechado || ThisItem.Kind = "item"
+                  Width: =Parent.TemplateWidth - Self.X - If(varMenuFechado, 0, 14)
+                  Wrap: =false
+                  X: =If(varMenuFechado, 0, ThisItem.Kind = "head", 18, 60)
+                  Y: =If(ThisItem.Kind = "head", 8, 0)
+      - recUserLine:
+          Control: Rectangle@2.3.0
+          Properties:
+            Fill: =ColorValue("#D8DEE6")
+            Height: =1
+            Width: =If(varMenuFechado, 44, 256)
+            X: =24
+            Y: =Parent.Height - 82
+      - imgUser:
+          Control: Image@2.2.3
+          Properties:
+            Height: =40
+            Image: =User().Image
+            ImagePosition: =ImagePosition.Fill
+            RadiusBottomLeft: =20
+            RadiusBottomRight: =20
+            RadiusTopLeft: =20
+            RadiusTopRight: =20
+            Tooltip: =User().FullName
+            Width: =40
+            X: =26
+            Y: =Parent.Height - 68
+      - lblUserNome:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(31, 41, 55, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Semibold
+            Height: =22
+            Size: =10.5
+            Text: =User().FullName
+            Tooltip: =Self.Text
+            Visible: =!varMenuFechado
+            Width: =210
+            Wrap: =false
+            X: =74
+            Y: =Parent.Height - 70
+      - lblUserMail:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(107, 114, 128, 1)
+            Font: =Font.'Open Sans'
+            Height: =20
+            Size: =8
+            Text: =User().Email
+            Tooltip: =Self.Text
+            Visible: =!varMenuFechado
+            Width: =210
+            Wrap: =false
+            X: =74
+            Y: =Parent.Height - 48
+      - Button2:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(229, 231, 235, 1)
+            BorderStyle: =BorderStyle.None
+            BorderThickness: =0
+            Color: =RGBA(255, 255, 255, 1)
+            DisabledBorderColor: =Self.BorderColor
+            DisabledColor: =RGBA(161, 159, 157, 1)
+            DisabledFill: =RGBA(255, 255, 255, 1)
+            DisplayMode: =DisplayMode.View
+            Fill: =RGBA(255, 255, 255, 1)
+            Font: =Font.'Open Sans'
+            Height: =Parent.Height - 16
+            HoverBorderColor: =RGBA(0, 0, 0, 0)
+            HoverColor: =RGBA(255, 255, 255, 1)
+            HoverFill: =RGBA(16, 110, 190, 1)
+            PressedBorderColor: =RGBA(0, 69, 120, 1)
+            PressedColor: =RGBA(255, 255, 255, 1)
+            PressedFill: =RGBA(16, 110, 190, 1)
+            RadiusBottomLeft: =14
+            RadiusBottomRight: =14
+            RadiusTopLeft: =14
+            RadiusTopRight: =14
+            Text: =""
+            Width: =Parent.Width - 312 + If(varMenuFechado, 212, 0)
+            X: =304 - If(varMenuFechado, 212, 0)
+            Y: =8
+      - txtNomeProjeto:
+          Control: Classic/TextInput@2.3.2
+          Properties:
+            BorderThickness: =0
+            Color: =RGBA(31, 41, 55, 1)
+            Default: =varProjeto.Título
+            DelayOutput: =true
+            DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+            Fill: =RGBA(0, 0, 0, 0)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Semibold
+            Height: =28
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverFill: =RGBA(241, 245, 249, 1)
+            OnChange: |-
+              =If(IsBlank(Trim(Self.Text)), Reset(txtNomeProjeto), !IsBlank(varProjeto) && Self.Text <> varProjeto.Título, Set(varProjeto, Patch('PRJ Projetos', LookUp('PRJ Projetos', ID = varProjeto.ID), {Título: Self.Text})); Refresh('PRJ Projetos'); ClearCollect(colProj, 'PRJ Projetos'))
+            PaddingBottom: =0
+            PaddingTop: =0
+            RadiusBottomLeft: =6
+            RadiusBottomRight: =6
+            RadiusTopLeft: =6
+            RadiusTopRight: =6
+            Size: =16
+            Width: =600
+            X: =308 - If(varMenuFechado, 212, 0)
+            Y: =14
+      - lblProjSub:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(107, 114, 128, 1)
+            Font: =Font.'Open Sans'
+            Height: =20
+            PaddingLeft: =0
+            Size: =10
+            Text: |-
+              =With({n: CountRows(Filter(colLinhas, Tipo = "ativ")), f: CountRows(Filter(colLinhas, Tipo = "ativ" && Status = "Feito"))}, If(n = 0, "", n & If(n = 1, " atividade", " atividades") & " · " & f & If(f = 1, " feita", " feitas")))
+            Width: =400
+            Wrap: =false
+            X: =320 - If(varMenuFechado, 212, 0)
+            Y: =40
+      - btnRebuild:
+          Control: Classic/Button@2.2.0
+          Properties:
+            Fill: =RGBA(0, 0, 0, 0)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Height: =2
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            OnSelect: |-
+              =If(varLocal, Set(varLocal, false), Concurrent(ClearCollect(colCom, 'PRJ Comentarios'), ClearCollect(colProj, 'PRJ Projetos'), Refresh('PRJ Atividades'); ClearCollect(colAtiv, 'PRJ Atividades'), Refresh('PRJ Subatividades'); ClearCollect(colSub, 'PRJ Subatividades'), Refresh('PRJ Grupos'); ClearCollect(colCat, 'PRJ Grupos')); Set(varSync, Now())); If(IsBlank(varProjeto), Set(varProjeto, First(colProj))); Clear(colTemp); ForAll(Filter(colCat, Projeto.Id = varProjeto.ID) As C, Collect(colTemp, {Chave: Text(Coalesce(C.Ordem, 0), "000") & Text(C.ID, "0000") & "0", Tipo: "cat", Id: C.ID, PaiId: C.ID, Titulo: C.Título, Status: "", QuemFaz: "", Resp: "", Prazo: Date(1900, 1, 1), Pct: 0}); Collect(colTemp, {Chave: Text(Coalesce(C.Ordem, 0), "000") & Text(C.ID, "0000") & "2", Tipo: "addAtiv", Id: 0, PaiId: C.ID, Titulo: "", Status: "", QuemFaz: "", Resp: "", Prazo: Date(1900, 1, 1), Pct: 0})); ForAll(Filter(colAtiv, ProjetoRef.Id = varProjeto.ID) As A, With({k: Text(Coalesce(LookUp(colCat, ID = A.CategoriaRef.Id).Ordem, 0), "000") & Text(A.CategoriaRef.Id, "0000")}, Collect(colTemp, {Chave: k & "1" & Text(Coalesce(A.Ordem, A.ID), "0000") & "0", Tipo: "ativ", Id: A.ID, PaiId: A.CategoriaRef.Id, Titulo: A.Título, Status: A.Status.Value, QuemFaz: A.QuemFaz, Resp: Concat(A.Responsavel, DisplayName, ", "), RespMail: Lower(First(A.Responsavel).Email), Prazo: A.Prazo, Pct: A.PercConcluido}); Collect(colTemp, {Chave: k & "1" & Text(Coalesce(A.Ordem, A.ID), "0000") & "2", Tipo: "addSub", Id: 0, PaiId: A.ID, Titulo: "", Status: "", QuemFaz: "", Resp: "", Prazo: Date(1900, 1, 1), Pct: 0}))); ForAll(Filter(colTemp, Tipo = "ativ") As A2, ForAll(Filter(colSub, Atividade.Id = A2.Id) As S, Collect(colTemp, {Chave: Left(A2.Chave, 12) & "1" & Text(Coalesce(S.Ordem, S.ID), "0000"), Tipo: "sub", Id: S.ID, PaiId: A2.Id, Titulo: S.Título, Status: S.Status.Value, QuemFaz: S.QuemFaz, Resp: Concat(S.Responsavel, DisplayName, ", "), RespMail: Lower(First(S.Responsavel).Email), Prazo: S.Prazo, Pct: S.PercConcluido}))); Collect(colTemp, {Chave: "999", Tipo: "addCat", Id: 0, PaiId: 0, Titulo: "", Status: "", QuemFaz: "", Resp: "", Prazo: Date(1900, 1, 1), Pct: 0}); ClearCollect(colLinhas, SortByColumns(colTemp, "Chave", SortOrder.Ascending)); ClearCollect(colFaltam, Filter(Distinct(Filter(colLinhas, !IsBlank(RespMail)), RespMail), !(Value in colFotos.Email))); Collect(colFotos, ForAll(colFaltam As M, With({f: IfError(UsuáriosdoOffice365.UserPhotoV2(M.Value), Blank())}, {Email: M.Value, TemFoto: !IsBlank(f), Foto: f})))
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            Text: =""
+            Width: =2
+      - recCover:
+          Control: Rectangle@2.3.0
+          Properties:
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =Button2.Height
+            Visible: =false
+            Width: =Button2.X + Button2.Width - Self.X
+            X: =Parent.Width - 300
+            Y: =Button2.Y
+      - galLinhas:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            Height: =Parent.Height - 132
+            Items: |-
+              =With({base: Filter(colLinhas, (!(Tipo in ["sub", "addSub"]) || !IsBlank(LookUp(colAbertas, Id = PaiId))) && (!(Tipo in ["ativ", "addAtiv"]) || IsBlank(LookUp(colFechadas, Id = PaiId))) && (!(Tipo in ["sub", "addSub"]) || IsBlank(LookUp(colFechadas, Id = LookUp(colLinhas, Tipo = "ativ" && Id = PaiId).PaiId))))}, Ungroup(ForAll(base As r, {g: Switch(r.Tipo, "cat", If(IsBlank(LookUp(colFechadas, Id = r.Id)), Table(r, Patch(r, {Tipo: "head"})), Table(r)), "addAtiv", Table(r, Patch(r, {Tipo: "foot"})), Table(r))}), g))
+            OnSelect: =Set(varAtivResp, Blank()); Set(varDel, "")
+            TemplatePadding: =0
+            TemplateSize: =36
+            Visible: =varAba <> "visao"
+            Width: =Parent.Width - 332 + If(varMenuFechado, 212, 0)
+            X: =320 - If(varMenuFechado, 212, 0)
+            Y: =112
+          Children:
+            - imgLinha:
+                Control: Image@2.2.3
+                Properties:
+                  Height: =Parent.TemplateHeight
+                  Image: |-
+                    =With({t: ThisItem.Tipo, w: Round(Parent.TemplateWidth, 0) - 16},
+                      If(t = "addCat" || (t = "cat" && IsBlank(LookUp(colFechadas, Id = ThisItem.Id))), Blank(),
+                        "data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' width='" & (w + 16) & "' height='36'>" &
+                          If(t = "cat", "<rect y='3' width='" & w & "' height='32' fill='#F8FAFC'/><rect y='3' width='6' height='32' fill='#111827'/>",
+                            t = "foot", With({a: Filter(colLinhas, Tipo = "ativ" && PaiId = ThisItem.PaiId), x: w - 510},
+                              With({n: Max(1, CountRows(a))}, With({f: Round(108 * CountRows(Filter(a, Status = "Feito")) / n, 0), e: Round(108 * CountRows(Filter(a, Status = "Em andamento")) / n, 0), l: Round(108 * CountRows(Filter(a, Status = "Em atraso")) / n, 0)},
+                                "<g transform='translate(" & x & ",4)'><rect width='108' height='20' fill='#797E93'/><rect width='" & f & "' height='20' fill='#00C875'/><rect x='" & f & "' width='" & e & "' height='20' fill='#FDAB3D'/><rect x='" & (f + e) & "' width='" & Min(l, 108 - f - e) & "' height='20' fill='#E2445C'/></g>"))),
+                            If(t = "head", "<rect width='" & w & "' height='36' fill='#F1F5F9'/>", "") & "<path d='M0 35.5H" & w & If(t = "head", "M0 0.5H" & w, "") &
+                              If(t in ["ativ", "sub", "head"], Concat([516, 396, 256, 186, 97, 1], "M" & (w - Value) & ".5 0V36"), "") & "' stroke='#E5E7EB'/><rect width='6' height='36' fill='" & If(t in ["addAtiv", "addSub"], "#CBD5E1", "#111827") & "'/>") & "</svg>")))
+                  ImagePosition: =ImagePosition.Stretch
+                  Width: =Parent.TemplateWidth
+            - icoCat:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Color: =RGBA(17, 24, 39, 1)
+                  Height: =20
+                  Icon: =If(IsBlank(LookUp(colFechadas, Id = ThisItem.Id)), Icon.ChevronDown, Icon.ChevronRight)
+                  OnSelect: |-
+                    =If(IsBlank(LookUp(colFechadas, Id = ThisItem.Id)), Collect(colFechadas, {Id: ThisItem.Id}), RemoveIf(colFechadas, Id = ThisItem.Id))
+                  Visible: =ThisItem.Tipo = "cat"
+                  Width: =20
+                  X: =8
+                  Y: =10
+            - txtCat:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  BorderThickness: =0
+                  Color: =RGBA(17, 24, 39, 1)
+                  Default: =ThisItem.Titulo
+                  DelayOutput: =true
+                  DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+                  Fill: =RGBA(0, 0, 0, 0)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =34
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverFill: =RGBA(0, 0, 0, 0)
+                  OnChange: |-
+                    =If(IsBlank(Trim(Self.Text)), Reset(txtCat), Self.Text <> ThisItem.Titulo, Patch('PRJ Grupos', LookUp('PRJ Grupos', ID = ThisItem.Id), {Título: Self.Text}); Select(btnRebuild))
+                  Visible: =ThisItem.Tipo = "cat"
+                  Width: =500
+                  X: =30
+                  Y: =2
+            - lblCatQtd:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight
+                  Size: =10
+                  Text: |-
+                    =If(ThisItem.Tipo = "cat", With({n: CountRows(Filter(colLinhas, Tipo = "ativ" && PaiId = ThisItem.Id))}, n & If(n = 1, " atividade", " atividades")))
+                  Visible: =ThisItem.Tipo = "cat"
+                  Width: =140
+                  X: =540
+            - hdElem:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight
+                  PaddingLeft: =12
+                  Size: =9.5
+                  Text: ="ATIVIDADE"
+                  Visible: =ThisItem.Tipo = "head"
+                  Width: =Parent.TemplateWidth - 112 - 456
+                  X: =36
+            - hdStatus:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight
+                  Size: =9.5
+                  Text: ="STATUS"
+                  Visible: =ThisItem.Tipo = "head"
+                  Width: =120
+                  X: =Parent.TemplateWidth - 112 - 420
+            - hdQuem:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight
+                  Size: =9.5
+                  Text: ="QUEM FAZ"
+                  Visible: =ThisItem.Tipo = "head"
+                  Width: =140
+                  X: =Parent.TemplateWidth - 112 - 300
+            - hdResp:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight
+                  Size: =9.5
+                  Text: ="RESP."
+                  Visible: =ThisItem.Tipo = "head"
+                  Width: =70
+                  X: =Parent.TemplateWidth - 112 - 160
+            - hdPrazo:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight
+                  Size: =9.5
+                  Text: ="FIM"
+                  Visible: =ThisItem.Tipo = "head"
+                  Width: =92
+                  X: =Parent.TemplateWidth - 112
+            - icoExp:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Height: =14
+                  Icon: =If(IsBlank(LookUp(colAbertas, Id = ThisItem.Id)), Icon.ChevronRight, Icon.ChevronDown)
+                  OnSelect: |-
+                    =If(IsBlank(LookUp(colAbertas, Id = ThisItem.Id)), Collect(colAbertas, {Id: ThisItem.Id}), Remove(colAbertas, LookUp(colAbertas, Id = ThisItem.Id)))
+                  Visible: =ThisItem.Tipo = "ativ"
+                  Width: =14
+                  X: =16
+                  Y: =11
+            - txtTitulo:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  BorderThickness: =0
+                  Color: =RGBA(31, 41, 55, 1)
+                  Default: =ThisItem.Titulo
+                  DelayOutput: =true
+                  DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+                  Fill: =RGBA(0, 0, 0, 0)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =30
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverFill: =RGBA(0, 0, 0, 0)
+                  OnChange: |-
+                    =If(IsBlank(Trim(Self.Text)), Reset(txtTitulo), Self.Text <> ThisItem.Titulo, If(ThisItem.Tipo = "ativ", Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Título: Self.Text}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {Título: Self.Text})); Select(btnRebuild))
+                  OnSelect: =Set(varAtivResp, Blank())
+                  Size: =10.5
+                  Tooltip: =ThisItem.Titulo
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"]
+                  Width: =Parent.TemplateWidth - 112 - 420 - 142 - If(ThisItem.Tipo = "sub", 62, 36)
+                  X: =If(ThisItem.Tipo = "sub", 62, 36)
+                  Y: =3
+            - lblSubQtd:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight
+                  Size: =9
+                  Text: =If(ThisItem.Tipo = "ativ", Text(CountRows(Filter(colLinhas, Tipo = "sub" && PaiId = ThisItem.Id))))
+                  Visible: =ThisItem.Tipo = "ativ" && Value(Self.Text) > 0
+                  Width: =24
+                  X: =Parent.TemplateWidth - 112 - 482
+            - icoCom:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Color: =If(!IsBlank(LookUp(colCom, If(ThisItem.Tipo = "ativ", Atividade.Id, Subatividade.Id) = ThisItem.Id)), RGBA(17, 24, 39, 1), RGBA(156, 163, 175, 1))
+                  Height: =18
+                  Icon: =Icon.Message
+                  OnSelect: =Set(varSel, ThisItem); Reset(txtNovoCom); ResetForm(frmCom); NewForm(frmCom); Refresh('PRJ Comentarios')
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"]
+                  Width: =18
+                  X: =Parent.TemplateWidth - 112 - 452
+                  Y: =9
+            - lblStatus:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =Color.White
+                  Fill: =Switch(ThisItem.Status, "Em atraso", RGBA(226, 68, 92, 1), "Em andamento", RGBA(253, 171, 61, 1), "Feito", RGBA(0, 200, 117, 1), RGBA(121, 126, 147, 1))
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight - 1
+                  OnSelect: =Set(varEdit, ThisItem.Tipo & ThisItem.Id)
+                  Size: =10.5
+                  Text: =ThisItem.Status
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"]
+                  Width: =119
+                  X: =Parent.TemplateWidth - 112 - 419
+            - txtQuem:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderThickness: =0
+                  Color: =RGBA(31, 41, 55, 1)
+                  Default: =ThisItem.QuemFaz
+                  DelayOutput: =true
+                  DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+                  Fill: =RGBA(0, 0, 0, 0)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =30
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverFill: =RGBA(0, 0, 0, 0)
+                  OnChange: |-
+                    =If(Self.Text <> ThisItem.QuemFaz, If(ThisItem.Tipo = "ativ", Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {QuemFaz: Self.Text}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {QuemFaz: Self.Text})); Select(btnRebuild))
+                  PaddingLeft: =5
+                  Size: =10.5
+                  Tooltip: =ThisItem.QuemFaz
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"]
+                  Width: =136
+                  X: =Parent.TemplateWidth - 112 - 298
+                  Y: =3
+            - icoResp:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Color: =RGBA(156, 163, 175, 1)
+                  Height: =20
+                  Icon: =Icon.Person
+                  OnSelect: =Set(varAtivResp, ThisItem.Tipo & ThisItem.Id); Reset(ComboBox1)
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && IsBlank(ThisItem.Resp) && varEditor
+                  Width: =20
+                  X: =lblResp.X + (lblResp.Width - 20) / 2
+                  Y: =8
+            - lblResp:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =RGBA(31, 41, 55, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight
+                  OnSelect: =Set(varAtivResp, ThisItem.Tipo & ThisItem.Id); Reset(ComboBox1)
+                  Size: =9
+                  Text: =ThisItem.Resp
+                  Visible: =false
+                  Width: =68
+                  X: =Parent.TemplateWidth - 112 - 159
+            - txtPrazo:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderThickness: =0
+                  Color: =RGBA(31, 41, 55, 1)
+                  Default: =If(IsBlank(ThisItem.Prazo), "", Text(ThisItem.Prazo, "dd/mm/yyyy"))
+                  DelayOutput: =true
+                  DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+                  Fill: =RGBA(0, 0, 0, 0)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =30
+                  HintText: ="/      /"
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverFill: =RGBA(0, 0, 0, 0)
+                  OnChange: |-
+                    =If(!IsBlank(Self.Text) && (Len(Self.Text) <> 10 || IsBlank(IfError(DateValue(Self.Text, "pt-BR"), Blank()))), Notify("Data inválida. Use dd/mm/aaaa", NotificationType.Warning); Reset(txtPrazo), Self.Text <> If(IsBlank(ThisItem.Prazo), "", Text(ThisItem.Prazo, "dd/mm/yyyy")), If(ThisItem.Tipo = "ativ", If(IsBlank(Self.Text), Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Prazo: Blank()}), Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Prazo: DateValue(Self.Text, "pt-BR")})), If(IsBlank(Self.Text), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {Prazo: Blank()}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {Prazo: DateValue(Self.Text, "pt-BR")}))); Select(btnRebuild))
+                  PaddingLeft: =2
+                  PaddingRight: =2
+                  Size: =10.5
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"]
+                  Width: =92
+                  X: =Parent.TemplateWidth - 112
+                  Y: =3
+            - lblAdd:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(17, 24, 39, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight
+                  OnSelect: |-
+                    =Switch(ThisItem.Tipo, "addAtiv", Patch('PRJ Atividades', Defaults('PRJ Atividades'), {Título: "Nova atividade", ProjetoRef: {Id: varProjeto.ID, Value: varProjeto.Título}, CategoriaRef: {Id: ThisItem.PaiId, Value: LookUp('PRJ Grupos', ID = ThisItem.PaiId).Título}, Status: {Value: "A fazer"}}), "addSub", Patch('PRJ Subatividades', Defaults('PRJ Subatividades'), {Título: "Nova subatividade", Atividade: {Id: ThisItem.PaiId, Value: LookUp('PRJ Atividades', ID = ThisItem.PaiId).Título}, Status: {Value: "A fazer"}}), Patch('PRJ Grupos', Defaults('PRJ Grupos'), {Título: "Novo grupo", Projeto: {Id: varProjeto.ID, Value: varProjeto.Título}, Ordem: Coalesce(Max(Filter('PRJ Grupos', Projeto.Id = varProjeto.ID), Ordem), 0) + 1})); Select(btnRebuild)
+                  PaddingLeft: =12
+                  Size: =10.5
+                  Text: =Switch(ThisItem.Tipo, "addAtiv", "+ Adicionar atividade", "addSub", "+ Adicionar subatividade", "+ Adicionar novo grupo")
+                  Visible: =ThisItem.Tipo in ["addAtiv", "addSub", "addCat"] && varEditor
+                  Width: =260
+                  X: =If(ThisItem.Tipo = "addSub", 62, If(ThisItem.Tipo = "addCat", 0, 36))
+            - icoSubir:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Height: =20
+                  Icon: =Icon.ChevronUp
+                  OnSelect: |-
+                    =With({cur: ThisItem, p: If(ThisItem.Tipo = "sub", 14, 9)},
+                      With({viz: Last(Sort(Filter(colLinhas, Tipo = cur.Tipo && PaiId = cur.PaiId && Value(Mid(Chave, p, 4)) < Value(Mid(cur.Chave, p, 4))), Value(Mid(Chave, p, 4))))},
+                        If(!IsBlank(viz.Chave),
+                          If(cur.Tipo = "ativ",
+                            Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = cur.Id), {Ordem: Value(Mid(viz.Chave, p, 4))});
+                            Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = viz.Id), {Ordem: Value(Mid(cur.Chave, p, 4))}),
+                            Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = cur.Id), {Ordem: Value(Mid(viz.Chave, p, 4))});
+                            Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = viz.Id), {Ordem: Value(Mid(cur.Chave, p, 4))})
+                          );
+                          Select(btnRebuild)
+                        )
+                      )
+                    )
+                  Visible: =(ThisItem.Tipo = "ativ" || ThisItem.Tipo = "sub") && varEditor
+                  Width: =20
+                  X: =Parent.TemplateWidth - 112 - 560
+                  Y: =8
+            - icoDescer:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Height: =20
+                  Icon: =Icon.ChevronDown
+                  OnSelect: |-
+                    =With({cur: ThisItem, p: If(ThisItem.Tipo = "sub", 14, 9)},
+                      With({viz: First(Sort(Filter(colLinhas, Tipo = cur.Tipo && PaiId = cur.PaiId && Value(Mid(Chave, p, 4)) > Value(Mid(cur.Chave, p, 4))), Value(Mid(Chave, p, 4))))},
+                        If(!IsBlank(viz.Chave),
+                          If(cur.Tipo = "ativ",
+                            Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = cur.Id), {Ordem: Value(Mid(viz.Chave, p, 4))});
+                            Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = viz.Id), {Ordem: Value(Mid(cur.Chave, p, 4))}),
+                            Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = cur.Id), {Ordem: Value(Mid(viz.Chave, p, 4))});
+                            Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = viz.Id), {Ordem: Value(Mid(cur.Chave, p, 4))})
+                          );
+                          Select(btnRebuild)
+                        )
+                      )
+                    )
+                  Visible: =(ThisItem.Tipo = "ativ" || ThisItem.Tipo = "sub") && varEditor
+                  Width: =20
+                  X: =Parent.TemplateWidth - 112 - 536
+                  Y: =8
+            - txtInicio:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  Align: =Align.Center
+                  BorderThickness: =0
+                  Color: =RGBA(31, 41, 55, 1)
+                  Default: =If(IsBlank(LookUp(colAtiv, ID = ThisItem.Id).Inicio), "", Text(LookUp(colAtiv, ID = ThisItem.Id).Inicio, "dd/mm/yyyy"))
+                  DelayOutput: =true
+                  DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+                  Fill: =RGBA(0, 0, 0, 0)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =30
+                  HintText: ="/      /"
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverFill: =RGBA(0, 0, 0, 0)
+                  OnChange: |-
+                    =If(!IsBlank(Self.Text) && (Len(Self.Text) <> 10 || IsBlank(IfError(DateValue(Self.Text, "pt-BR"), Blank()))), Notify("Data inválida. Use dd/mm/aaaa", NotificationType.Warning); Reset(txtInicio), Self.Text <> If(IsBlank(LookUp('PRJ Atividades', ID = ThisItem.Id).Inicio), "", Text(LookUp('PRJ Atividades', ID = ThisItem.Id).Inicio, "dd/mm/yyyy")), If(IsBlank(Self.Text), Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Inicio: Blank()}), Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Inicio: DateValue(Self.Text, "pt-BR")})); Select(btnRebuild))
+                  PaddingLeft: =2
+                  PaddingRight: =2
+                  Size: =10.5
+                  Visible: =ThisItem.Tipo = "ativ"
+                  Width: =92
+                  X: =Parent.TemplateWidth - 204
+                  Y: =3
+            - hdInicio:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.TemplateHeight
+                  Size: =9.5
+                  Text: ="INÍCIO"
+                  Visible: =ThisItem.Tipo = "head"
+                  Width: =92
+                  X: =Parent.TemplateWidth - 204
+            - Button3:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =RGBA(0, 0, 0, 0)
+                  BorderStyle: =BorderStyle.None
+                  BorderThickness: =0
+                  Color: =RGBA(255, 255, 255, 1)
+                  DisabledBorderColor: =RGBA(0, 0, 0, 0)
+                  DisabledColor: =RGBA(161, 159, 157, 1)
+                  DisabledFill: =RGBA(242, 242, 241, 0)
+                  DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+                  Fill: =RGBA(55, 65, 81, 1)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =28
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverColor: =Self.Color
+                  HoverFill: =ColorFade(Self.Fill, -8%)
+                  OnSelect: =Set(varAtivResp, ThisItem.Tipo & ThisItem.Id); Reset(ComboBox1)
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedFill: =ColorFade(Self.Fill, -16%)
+                  RadiusBottomLeft: =14
+                  RadiusBottomRight: =14
+                  RadiusTopLeft: =14
+                  RadiusTopRight: =14
+                  Size: =9
+                  Text: |-
+                    =With({p: Filter(Split(Trim(ThisItem.Resp), " "), !(Lower(Value) in ["", "de", "da", "do", "dos", "das", "e"]))}, Upper(Left(First(p).Value, 1) & Left(Last(FirstN(p, 2)).Value, If(CountRows(p) > 1, 1, 0))))
+                  Tooltip: =ThisItem.Resp
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && !IsBlank(ThisItem.Resp)
+                  Width: =28
+                  X: =lblResp.X + 6
+                  Y: =lblResp.Y + (lblResp.Height - 28) / 2
+            - ComboBox1:
+                Control: Classic/ComboBox@2.4.0
+                Properties:
+                  BorderColor: =RGBA(229, 231, 235, 1)
+                  ChevronBackground: =RGBA(241, 245, 249, 1)
+                  ChevronDisabledBackground: =RGBA(242, 242, 241, 0)
+                  ChevronDisabledFill: =RGBA(161, 159, 157, 1)
+                  ChevronFill: =RGBA(31, 41, 55, 1)
+                  ChevronHoverBackground: =RGBA(241, 245, 249, 1)
+                  ChevronHoverFill: =RGBA(31, 41, 55, 1)
+                  Color: =RGBA(31, 41, 55, 1)
+                  DisabledBorderColor: =RGBA(0, 0, 0, 0)
+                  DisabledColor: =RGBA(161, 159, 157, 1)
+                  DisabledFill: =RGBA(242, 242, 241, 0)
+                  DisplayFields: =["DisplayName"]
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =28
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverColor: =RGBA(31, 41, 55, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  InputTextPlaceholder: ="Nome ou e-mail"
+                  Items: |-
+                    =If(!IsBlank(varAtivResp) && ThisItem.Tipo & ThisItem.Id = varAtivResp, Filter(UsuáriosdoOffice365.SearchUser({searchTerm: Self.SearchText, top: 100}), !IsBlank(Surname)))
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(17, 24, 39, 1)
+                  SearchFields: =["DisplayName","Mail"]
+                  SelectMultiple: =false
+                  SelectionColor: =RGBA(255, 255, 255, 1)
+                  SelectionFill: =RGBA(17, 24, 39, 1)
+                  Size: =10.5
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && ThisItem.Tipo & ThisItem.Id = varAtivResp
+                  Width: =250
+                  X: =lblResp.X + lblResp.Width - 286
+                  Y: =lblResp.Y + (lblResp.Height - 28) / 2
+            - Button1:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =RGBA(0, 0, 0, 0)
+                  BorderStyle: =BorderStyle.None
+                  BorderThickness: =0
+                  Color: =RGBA(255, 255, 255, 1)
+                  DisabledBorderColor: =RGBA(0, 0, 0, 0)
+                  DisabledColor: =RGBA(161, 159, 157, 1)
+                  DisabledFill: =RGBA(242, 242, 241, 0)
+                  Fill: =RGBA(17, 24, 39, 1)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =28
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverColor: =Self.Color
+                  HoverFill: =ColorFade(Self.Fill, -8%)
+                  OnSelect: |-
+                    =If(IsBlank(ComboBox1.Selected.Mail), Notify("Escolha uma pessoa na lista", NotificationType.Warning), With({p: ComboBox1.Selected}, IfError(If(ThisItem.Tipo = "ativ", Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {QuemFaz: p.DisplayName, Responsavel: Table({'@odata.type': "#Microsoft.Azure.Connectors.SharePoint.SPListExpandedUser", Claims: "i:0#.f|membership|" & Lower(p.Mail), DisplayName: p.DisplayName, Email: p.Mail, Department: "", JobTitle: "", Picture: ""})}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {QuemFaz: p.DisplayName, Responsavel: Table({'@odata.type': "#Microsoft.Azure.Connectors.SharePoint.SPListExpandedUser", Claims: "i:0#.f|membership|" & Lower(p.Mail), DisplayName: p.DisplayName, Email: p.Mail, Department: "", JobTitle: "", Picture: ""})})), Notify("Erro ao salvar o responsável: " & FirstError.Message, NotificationType.Error), Notify("Responsável adicionado", NotificationType.Success); Set(varAtivResp, Blank()); Select(btnRebuild))))
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedFill: =ColorFade(Self.Fill, -16%)
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =11
+                  Text: ="✓"
+                  Tooltip: ="Adicionar responsável"
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && ThisItem.Tipo & ThisItem.Id = varAtivResp
+                  Width: =32
+                  X: =lblResp.X + lblResp.Width - 32
+                  Y: =lblResp.Y + (lblResp.Height - 28) / 2
+            - Button1_2:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =RGBA(0, 0, 0, 0)
+                  BorderStyle: =BorderStyle.None
+                  Color: =RGBA(156, 163, 175, 1)
+                  DisabledBorderColor: =RGBA(0, 0, 0, 0)
+                  DisabledColor: =RGBA(161, 159, 157, 1)
+                  DisabledFill: =RGBA(242, 242, 241, 0)
+                  Fill: =RGBA(0, 0, 0, 0)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =24
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverColor: =RGBA(185, 28, 28, 1)
+                  HoverFill: =RGBA(254, 226, 226, 1)
+                  OnSelect: =Set(varDelTipo, ThisItem.Tipo); Set(varDelId, ThisItem.Id); Set(varDel, "sim")
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedColor: =RGBA(185, 28, 28, 1)
+                  PressedFill: =RGBA(254, 226, 226, 1)
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Text: ="✕"
+                  Visible: =(ThisItem.Tipo = "cat" || ThisItem.Tipo = "ativ" || ThisItem.Tipo = "sub") && varEditor
+                  Width: =28
+                  X: =If(ThisItem.Tipo = "cat", Parent.TemplateWidth - Self.Width - 26, icoSubir.X + 52)
+                  Y: =If(ThisItem.Tipo = "cat", txtCat.Y + (txtCat.Height - 24) / 2, txtTitulo.Y + (txtTitulo.Height - 24) / 2)
+            - Image1:
+                Control: Image@2.2.3
+                Properties:
+                  BorderColor: =RGBA(0, 0, 0, 0)
+                  BorderStyle: =BorderStyle.None
+                  DisabledBorderColor: =RGBA(0, 0, 0, 0)
+                  DisabledFill: =RGBA(0, 0, 0, 0)
+                  DisplayMode: =If(varEditor, DisplayMode.Edit, DisplayMode.View)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  Height: =Button3.Height
+                  HoverBorderColor: =RGBA(0, 0, 0, 0)
+                  HoverFill: =RGBA(0, 0, 0, 0)
+                  Image: =LookUp(colFotos, Email = ThisItem.RespMail).Foto
+                  ImagePosition: =ImagePosition.Fill
+                  OnSelect: =Set(varAtivResp, ThisItem.Tipo & ThisItem.Id); Reset(ComboBox1)
+                  PressedBorderColor: =RGBA(0, 0, 0, 0)
+                  PressedFill: =RGBA(0, 0, 0, 0)
+                  RadiusBottomLeft: =14
+                  RadiusBottomRight: =14
+                  RadiusTopLeft: =14
+                  RadiusTopRight: =14
+                  Visible: =Button3.Visible && varAtivResp <> ThisItem.Tipo & ThisItem.Id && LookUp(colFotos, Email = ThisItem.RespMail).TemFoto
+                  Width: =Button3.Width
+                  X: =Button3.X
+                  Y: =Button3.Y
+            - icoMail:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Color: =RGBA(17, 24, 39, 1)
+                  Height: =20
+                  Icon: =Icon.Mail
+                  OnSelect: |-
+                    =With({r: If(ThisItem.Tipo = "ativ", With({a: LookUp('PRJ Atividades', ID = ThisItem.Id)}, {T: a.Título, P: a.Prazo, M: First(a.Responsavel).Email, N: First(a.Responsavel).DisplayName}), With({a: LookUp('PRJ Subatividades', ID = ThisItem.Id)}, {T: a.Título, P: a.Prazo, M: First(a.Responsavel).Email, N: First(a.Responsavel).DisplayName}))}, If(IsBlank(r.M), Notify("Adicione o responsável antes de enviar", NotificationType.Warning), IfError(Office365Outlook.SendEmailV2(r.M, "Nova atividade sob sua responsabilidade: " & r.T, "<table width='100%' cellpadding='0' cellspacing='0' style='background:#F3F4F6;font-family:Segoe UI,Arial,sans-serif'><tr><td align='center' style='padding:24px'><table width='560' cellpadding='0' cellspacing='0' style='background:#FFFFFF;border:1px solid #E5E7EB'><tr><td bgcolor='#1F2937' style='padding:22px 28px'>" & varTopoEmail & "<span style='font-size:13px;color:#D1D5DB'>Gestão de Projetos</span></td></tr><tr><td style='padding:28px;color:#111827;font-size:14px'><p style='margin:0 0 8px;font-size:18px;font-weight:bold'>Nova atividade para você</p><p style='margin:0 0 20px;color:#4B5563'>Olá, " & r.N & ". Você foi definido(a) como responsável pela atividade abaixo.</p><table width='100%' cellpadding='0' cellspacing='0' style='background:#F9FAFB;border-left:4px solid #111827'><tr><td style='padding:16px 18px'><span style='font-size:11px;color:#6B7280'>PROJETO</span><br>" & varProjeto.Título & "<br><br><span style='font-size:11px;color:#6B7280'>ATIVIDADE</span><br><b>" & r.T & "</b><br><br><span style='font-size:11px;color:#6B7280'>PRAZO</span><br>" & If(IsBlank(r.P), "a definir", Text(r.P, "dd/mm/yyyy")) & "</td></tr></table><table cellpadding='0' cellspacing='0' style='margin-top:22px'><tr><td bgcolor='#111827' style='padding:12px 28px'><a href='" & varLinkApp & "' style='color:#FFFFFF;text-decoration:none;font-weight:bold'>Abrir no app</a></td></tr></table><p style='margin:18px 0 0;padding:12px 14px;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;font-size:12px'><b>Primeiro acesso?</b> Ao abrir o app, clique em <b>Permitir</b> para conectar seu acesso e poder preencher.</p></td></tr><tr><td style='padding:14px 28px;border-top:1px solid #E5E7EB;font-size:11px;color:#9CA3AF'>Mensagem automática do app Gestão de Projetos.</td></tr></table></td></tr></table>"), Notify("Erro ao enviar o e-mail: " & FirstError.Message, NotificationType.Error), Notify("E-mail enviado para " & r.N, NotificationType.Success))))
+                  Tooltip: ="Enviar e-mail ao responsável"
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && !IsBlank(ThisItem.Resp) && ThisItem.Tipo & ThisItem.Id <> varAtivResp && varEditor
+                  Width: =20
+                  X: =lblResp.X + lblResp.Width - 26
+                  Y: =8
+            - optFeito:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =Color.White
+                  Fill: =RGBA(0, 200, 117, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight - 6
+                  OnSelect: |-
+                    =If(ThisItem.Tipo = "ativ", Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Status: {Value: "Feito"}}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {Status: {Value: "Feito"}})); Set(varEdit, ""); If(IsEmpty(Errors('PRJ Atividades')) && IsEmpty(Errors('PRJ Subatividades')), UpdateIf(colAtiv, ThisItem.Tipo = "ativ" && ID = ThisItem.Id, {Status: {Value: "Feito"}}); UpdateIf(colSub, ThisItem.Tipo = "sub" && ID = ThisItem.Id, {Status: {Value: "Feito"}}); UpdateIf(colLinhas, Tipo = ThisItem.Tipo && Id = ThisItem.Id, {Status: "Feito"}), Select(btnRebuild))
+                  Size: =9.5
+                  Text: ="Feito"
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && varEdit = ThisItem.Tipo & ThisItem.Id && varEditor
+                  Width: =98
+                  X: =Parent.TemplateWidth - 112 - 100
+                  Y: =3
+            - optAnd:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =Color.White
+                  Fill: =RGBA(253, 171, 61, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight - 6
+                  OnSelect: |-
+                    =If(ThisItem.Tipo = "ativ", Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Status: {Value: "Em andamento"}}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {Status: {Value: "Em andamento"}})); Set(varEdit, ""); If(IsEmpty(Errors('PRJ Atividades')) && IsEmpty(Errors('PRJ Subatividades')), UpdateIf(colAtiv, ThisItem.Tipo = "ativ" && ID = ThisItem.Id, {Status: {Value: "Em andamento"}}); UpdateIf(colSub, ThisItem.Tipo = "sub" && ID = ThisItem.Id, {Status: {Value: "Em andamento"}}); UpdateIf(colLinhas, Tipo = ThisItem.Tipo && Id = ThisItem.Id, {Status: "Em andamento"}), Select(btnRebuild))
+                  Size: =9.5
+                  Text: ="Em andamento"
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && varEdit = ThisItem.Tipo & ThisItem.Id && varEditor
+                  Width: =98
+                  X: =Parent.TemplateWidth - 112 - 199
+                  Y: =3
+            - optTodo:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =Color.White
+                  Fill: =RGBA(121, 126, 147, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight - 6
+                  OnSelect: |-
+                    =If(ThisItem.Tipo = "ativ", Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Status: {Value: "A fazer"}}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {Status: {Value: "A fazer"}})); Set(varEdit, ""); If(IsEmpty(Errors('PRJ Atividades')) && IsEmpty(Errors('PRJ Subatividades')), UpdateIf(colAtiv, ThisItem.Tipo = "ativ" && ID = ThisItem.Id, {Status: {Value: "A fazer"}}); UpdateIf(colSub, ThisItem.Tipo = "sub" && ID = ThisItem.Id, {Status: {Value: "A fazer"}}); UpdateIf(colLinhas, Tipo = ThisItem.Tipo && Id = ThisItem.Id, {Status: "A fazer"}), Select(btnRebuild))
+                  Size: =9.5
+                  Text: ="A fazer"
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && varEdit = ThisItem.Tipo & ThisItem.Id && varEditor
+                  Width: =98
+                  X: =Parent.TemplateWidth - 112 - 298
+                  Y: =3
+            - optAtraso:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  Color: =Color.White
+                  Fill: =RGBA(226, 68, 92, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =Parent.TemplateHeight - 6
+                  OnSelect: |-
+                    =If(ThisItem.Tipo = "ativ", Patch('PRJ Atividades', LookUp('PRJ Atividades', ID = ThisItem.Id), {Status: {Value: "Em atraso"}}), Patch('PRJ Subatividades', LookUp('PRJ Subatividades', ID = ThisItem.Id), {Status: {Value: "Em atraso"}})); Set(varEdit, ""); If(IsEmpty(Errors('PRJ Atividades')) && IsEmpty(Errors('PRJ Subatividades')), UpdateIf(colAtiv, ThisItem.Tipo = "ativ" && ID = ThisItem.Id, {Status: {Value: "Em atraso"}}); UpdateIf(colSub, ThisItem.Tipo = "sub" && ID = ThisItem.Id, {Status: {Value: "Em atraso"}}); UpdateIf(colLinhas, Tipo = ThisItem.Tipo && Id = ThisItem.Id, {Status: "Em atraso"}), Select(btnRebuild))
+                  Size: =9.5
+                  Text: ="Em atraso"
+                  Visible: =ThisItem.Tipo in ["ativ", "sub"] && varEdit = ThisItem.Tipo & ThisItem.Id && varEditor
+                  Width: =98
+                  X: =Parent.TemplateWidth - 113
+                  Y: =3
+      - galVisao:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =Parent.Height - 132
+            Items: =If(varAba = "visao", [1])
+            TemplatePadding: =0
+            TemplateSize: =40 + Max(250, 76 + 48 * CountRows(Filter(colLinhas, Tipo = "cat"))) + 96 + 30 * CountRows(Filter(colLinhas, Tipo = "cat" || Tipo = "ativ")) + 30
+            Visible: =varAba = "visao"
+            Width: =Parent.Width - 316 + If(varMenuFechado, 212, 0)
+            X: =304 - If(varMenuFechado, 212, 0)
+            Y: =112
+          Children:
+            - imgVisao:
+                Control: Image@2.2.3
+                Properties:
+                  Height: =Parent.TemplateHeight
+                  Image: |-
+                    =With({w: Round(Parent.TemplateWidth, 0), t: ForAll(Filter(colLinhas, Tipo = "ativ") As r, With({a: LookUp(colAtiv, ID = r.Id)}, {Id: r.Id, Cat: r.PaiId, Nome: r.Titulo, Status: r.Status, Ini: a.Inicio, Fim: a.Prazo})), cats: Filter(colLinhas, Tipo = "cat"), rows: Filter(colLinhas, Tipo in ["cat", "ativ"])},
+                     With({tot: CountRows(t), feitas: CountIf(t, Status = "Feito"), atras: CountIf(t, Status <> "Feito" && !IsBlank(Fim) && Fim < Today()), ncat: CountRows(cats), dmin: If(CountIf(t, !IsBlank(Coalesce(Ini, Fim))) = 0, Today(), Min(Filter(t, !IsBlank(Coalesce(Ini, Fim))), Coalesce(Ini, Fim))), dmax: If(CountIf(t, !IsBlank(Coalesce(Fim, Ini))) = 0, Today() + 60, Max(Filter(t, !IsBlank(Coalesce(Fim, Ini))), Coalesce(Fim, Ini)))},
+                     With({pct: If(tot = 0, 0, Round(100 * feitas / tot, 0)), ch: Max(250, 76 + 48 * ncat), ini: If(dmin < Today(), dmin, Today()) - 7, fim: If(dmax > Today() + 45, dmax, Today() + 45) + 7},
+                     With({span: Max(1, DateDiff(ini, fim)), lx: 340, gw: w - 370, gy: 40 + ch + 96, hoje: Today()},
+                     With({passo: 7 * Max(1, RoundUp(span / 112, 0)), H: gy + 30 * CountRows(rows) + 30},
+                     "data:image/svg+xml;utf8," & EncodeUrl(
+                     "<svg xmlns='http://www.w3.org/2000/svg' width='" & w & "' height='" & H & "' font-family='Open Sans, Segoe UI, sans-serif' fill='#1F2937'><rect width='100%' height='100%' fill='#FFFFFF'/>" &
+                     "<circle cx='28' cy='20' r='12' fill='#111827'/><text x='28' y='25' font-size='13' font-weight='700' fill='#fff' text-anchor='middle'>1</text><text x='50' y='26' font-size='17' font-weight='600' fill='#111827'>Visão geral</text>" &
+                     "<rect x='16' y='40' width='420' height='" & ch & "' rx='8' fill='#F8FAFC' stroke='#E5E7EB'/><circle cx='116' cy='150' r='70' fill='none' stroke='#E5E7EB' stroke-width='18'/><circle cx='116' cy='150' r='70' fill='none' stroke='#00C875' stroke-width='18' stroke-dasharray='" & Round(4.4 * pct, 0) & " 440' transform='rotate(-90 116 150)'/><text x='116' y='156' font-size='28' font-weight='700' text-anchor='middle'>" & pct & "%</text><text x='116' y='176' font-size='11' fill='#6B7280' text-anchor='middle'>concluído</text><text x='116' y='252' font-size='12' font-weight='600' text-anchor='middle'>Progresso geral</text>" &
+                     "<g font-size='26' font-weight='700' text-anchor='middle'><text x='274' y='118'>" & ncat & "</text><text x='374' y='118'>" & tot & "</text><text x='274' y='208'>" & feitas & "</text><text x='374' y='208' fill='#E2445C'>" & atras & "</text></g><g font-size='11' fill='#6B7280' text-anchor='middle'><text x='274' y='138'>Grupos</text><text x='374' y='138'>Etapas</text><text x='274' y='228'>Etapas feitas</text><text x='374' y='228'>Etapas atrasadas</text></g>" &
+                     "<rect x='452' y='40' width='" & (w - 468) & "' height='" & ch & "' rx='8' fill='#F8FAFC' stroke='#E5E7EB'/><text x='468' y='68' font-size='14' font-weight='600'>Progresso por grupo</text>" &
+                     Concat(Sequence(ncat), With({c: Index(cats, Value), y: 40 + 48 * Value + 40, bx: 690, bw: Max(60, w - 690 - 180)},
+                      With({g: Filter(t, Cat = c.Id)}, With({n: CountRows(g), f: CountIf(g, Status = "Feito"), e: CountIf(g, Status = "Em andamento"), l: CountIf(g, Status <> "Feito" && !IsBlank(Fim) && Fim < hoje)},
+                      With({wf: If(n = 0, 0, Round(bw * f / n, 0)), we: If(n = 0, 0, Round(bw * e / n, 0))},
+                      "<text x='468' y='" & (y - 3) & "' font-size='12' font-weight='700'>" & Substitute(Substitute(Left(c.Titulo, 30), "&", "&amp;"), "<", "&lt;") & "</text><text x='468' y='" & (y + 13) & "' font-size='10' fill='#6B7280'>" & f & " de " & n & " etapas feitas</text><rect x='" & bx & "' y='" & (y - 4) & "' width='" & bw & "' height='10' fill='#E5E7EB'/><rect x='" & bx & "' y='" & (y - 4) & "' width='" & wf & "' height='10' fill='#00C875'/><rect x='" & (bx + wf) & "' y='" & (y - 4) & "' width='" & we & "' height='10' fill='#FDAB3D'/><text x='" & (bx + bw + 14) & "' y='" & (y + 5) & "' font-size='13' font-weight='700'>" & If(n = 0, 0, Round(100 * f / n, 0)) & "%</text><rect x='" & (w - 126) & "' y='" & (y - 10) & "' width='94' height='22' rx='11' fill='" & If(l > 0, "#E2445C", "#579BFC") & "'/><text x='" & (w - 79) & "' y='" & (y + 5) & "' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>" & If(l = 0, "No prazo", l & If(l = 1, " atrasada", " atrasadas")) & "</text>"))))) &
+                     "<circle cx='28' cy='" & (40 + ch + 34) & "' r='12' fill='#111827'/><text x='28' y='" & (40 + ch + 39) & "' font-size='13' font-weight='700' fill='#fff' text-anchor='middle'>2</text><text x='50' y='" & (40 + ch + 40) & "' font-size='17' font-weight='600' fill='#111827'>Cronograma das etapas - Gantt</text><rect x='16' y='" & (gy - 36) & "' width='" & (w - 32) & "' height='" & (30 * CountRows(rows) + 54) & "' rx='8' fill='#F8FAFC' stroke='#E5E7EB'/>" &
+                     Concat(Sequence(RoundDown(DateDiff(ini, fim) / passo, 0) + 1), With({d: ini + (Value - 1) * passo}, With({x: lx + Round(gw * DateDiff(ini, d) / span, 0)}, "<line x1='" & x & "' y1='" & (gy - 4) & "' x2='" & x & "' y2='" & (H - 16) & "' stroke='#F0F2F5'/><text x='" & x & "' y='" & (gy - 14) & "' font-size='10' fill='#6B7280' text-anchor='middle'>" & Text(d, "dd/mm") & "</text>"))) &
+                     Concat(Sequence(CountRows(rows)), With({r: Index(rows, Value), y: gy + 30 * (Value - 1)},
+                      With({a: LookUp(t, Id = r.Id), nome: Substitute(Substitute(If(Len(r.Titulo) > 48, Left(r.Titulo, 47) & "…", r.Titulo), "&", "&amp;"), "<", "&lt;")},
+                      If(r.Tipo = "cat", "<text x='32' y='" & (y + 19) & "' font-size='12' font-weight='700' fill='#111827'>" & nome & "</text>",
+                      With({late: a.Status <> "Feito" && !IsBlank(a.Fim) && a.Fim < hoje, x1: lx + Round(gw * DateDiff(ini, Coalesce(a.Ini, a.Fim, hoje)) / span, 0), x2: lx + Round(gw * DateDiff(ini, Coalesce(a.Fim, a.Ini, hoje)) / span, 0)},
+                      With({cor: If(a.Status = "Feito", "#00C875", late, "#E2445C", a.Status = "Em andamento", "#FDAB3D", "#757575")},
+                      "<text x='44' y='" & (y + 19) & "' font-size='11' fill='" & If(late, "#E2445C", "#1F2937") & "'>" & nome & "</text>" &
+                      If(IsBlank(a.Ini) && IsBlank(a.Fim), "<text x='" & (lx + 8) & "' y='" & (y + 19) & "' font-size='10' fill='#B0B7C3'>sem data</text>",
+                       IsBlank(a.Ini) || IsBlank(a.Fim), "<path d='M" & x1 & " " & (y + 8) & " l7 7 l-7 7 l-7 -7 z' fill='" & cor & "'/>",
+                       "<rect x='" & x1 & "' y='" & (y + 8) & "' width='" & Max(8, x2 - x1) & "' height='14' rx='4' fill='" & cor & "'/>"))))))) &
+                     With({xh: lx + Round(gw * DateDiff(ini, hoje) / span, 0)}, "<line x1='" & xh & "' y1='" & (gy - 4) & "' x2='" & xh & "' y2='" & (H - 16) & "' stroke='#E2445C' stroke-dasharray='4 3'/>") & "</svg>"))))))
+                  Width: =Parent.TemplateWidth
+      - Button1_1:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(0, 0, 0, 0)
+            BorderStyle: =BorderStyle.None
+            BorderThickness: =0
+            Color: =RGBA(185, 28, 28, 1)
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            DisabledColor: =RGBA(161, 159, 157, 1)
+            DisabledFill: =RGBA(242, 242, 241, 0)
+            Fill: =RGBA(254, 226, 226, 1)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =36
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: =Set(varDelTipo, "proj"); Set(varDelId, varProjeto.ID); Set(varDel, "sim")
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: =If(varProjeto.Tipo = "Atividade", "Excluir atividade", "Excluir projeto")
+            Visible: =!IsBlank(varProjeto) && IsBlank(varSel) && varEditor
+            Width: =150
+            X: =Parent.Width - 28 - Self.Width
+            Y: =16
+      - btnAbaElem:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =If(varAba <> "visao", RGBA(255, 255, 255, 1), RGBA(31, 41, 55, 1))
+            Fill: =If(varAba <> "visao", RGBA(17, 24, 39, 1), RGBA(241, 245, 249, 1))
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =34
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: =Set(varAba, "elementos"); Set(varSel, Blank())
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="Atividades"
+            Width: =170
+            X: =320 - If(varMenuFechado, 212, 0)
+            Y: =70
+      - btnAbaVisao:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =If(varAba = "visao", RGBA(255, 255, 255, 1), RGBA(31, 41, 55, 1))
+            Fill: =If(varAba = "visao", RGBA(17, 24, 39, 1), RGBA(241, 245, 249, 1))
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =34
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: =Set(varAba, "visao"); Set(varSel, Blank())
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="Visão do projeto"
+            Width: =170
+            X: =498 - If(varMenuFechado, 212, 0)
+            Y: =70
+      - recPanel:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(229, 231, 235, 1)
+            BorderThickness: =1
+            DisabledBorderColor: =RGBA(229, 231, 235, 1)
+            DisabledFill: =RGBA(241, 245, 249, 1)
+            DisplayMode: =DisplayMode.View
+            Fill: =RGBA(241, 245, 249, 1)
+            Height: =Button2.Height
+            HoverBorderColor: =RGBA(229, 231, 235, 1)
+            HoverFill: =RGBA(241, 245, 249, 1)
+            PressedFill: =RGBA(241, 245, 249, 1)
+            RadiusBottomLeft: =14
+            RadiusBottomRight: =14
+            RadiusTopLeft: =14
+            RadiusTopRight: =14
+            Text: =""
+            Visible: =!IsBlank(varSel)
+            Width: =Button2.X + Button2.Width - Self.X
+            X: =Parent.Width - 500
+            Y: =Button2.Y
+      - lblComTitulo:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(31, 41, 55, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Semibold
+            Height: =52
+            PaddingLeft: =0
+            Text: =If(IsBlank(varSel), "", "Comentários – " & varSel.Titulo)
+            Visible: =!IsBlank(varSel)
+            Width: =426
+            X: =Parent.Width - 484
+            Y: =18
+      - galCom:
+          Control: Gallery@2.15.0
+          Variant: VariableHeight
+          Properties:
+            Height: =Parent.Height - 76 - 272
+            Items: =If(!IsBlank(varSel), Sort(Filter('PRJ Comentarios', If(varSel.Tipo = "ativ", Atividade.Id = varSel.Id, Subatividade.Id = varSel.Id)), Criado, SortOrder.Descending))
+            TemplatePadding: =4
+            TemplateSize: =100
+            Visible: =!IsBlank(varSel)
+            Width: =476
+            X: =Parent.Width - 488
+            Y: =76
+          Children:
+            - recComCard:
+                Control: Rectangle@2.3.0
+                Properties:
+                  BorderColor: =RGBA(229, 231, 235, 1)
+                  BorderThickness: =1
+                  Fill: =RGBA(255, 255, 255, 1)
+                  Height: =lblArq2.Y + lblArq2.Height + 6
+                  Width: =Parent.TemplateWidth - 16
+                  X: =4
+                  Y: =4
+            - Image2:
+                Control: Image@2.2.3
+                Properties:
+                  Height: =34
+                  Image: |-
+                    =With({m: ThisItem.'Criado por'.Email, p: Filter(Split(Trim(ThisItem.'Criado por'.DisplayName), " "), !(Lower(Value) in ["", "de", "da", "do", "dos", "das", "e"]))}, If(IfError(UsuáriosdoOffice365.UserPhotoMetadata(m).HasPhoto, false), UsuáriosdoOffice365.UserPhotoV2(m), "data:image/svg+xml;utf8," & EncodeUrl("<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><rect width='32' height='32' fill='#374151'/><text x='16' y='21' font-family='Segoe UI' font-size='13' font-weight='600' text-anchor='middle' fill='#FFFFFF'>" & Upper(Left(First(p).Value, 1) & Left(Last(FirstN(p, 2)).Value, If(CountRows(p) > 1, 1, 0))) & "</text></svg>")))
+                  ImagePosition: =ImagePosition.Fill
+                  RadiusBottomLeft: =17
+                  RadiusBottomRight: =17
+                  RadiusTopLeft: =17
+                  RadiusTopRight: =17
+                  Width: =34
+                  X: =12
+                  Y: =14
+            - lblComAutor:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(31, 41, 55, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =20
+                  Size: =10.5
+                  Text: =ThisItem.'Criado por'.DisplayName
+                  Width: =Parent.TemplateWidth - 72
+                  Wrap: =false
+                  X: =54
+                  Y: =12
+            - lblComData:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =18
+                  Size: =9
+                  Text: =Text(ThisItem.Criado, "dd/mm/yyyy hh:mm")
+                  Width: =Parent.TemplateWidth - 72
+                  X: =54
+                  Y: =32
+            - lblComTexto:
+                Control: Label@2.5.1
+                Properties:
+                  AutoHeight: '=false   '
+                  Color: =RGBA(0, 0, 0, 0)
+                  Height: '=lblComHtml.Height   '
+                  Size: =11
+                  Text: =""
+                  Width: =Parent.TemplateWidth - 30
+                  X: =10
+                  Y: =56
+            - imgAnx1:
+                Control: Image@2.2.3
+                Properties:
+                  BorderColor: =RGBA(229, 231, 235, 1)
+                  BorderThickness: =1
+                  Height: =If(CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 1, 90, 0)
+                  Image: =If(CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 1, Index(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")), 1).Value)
+                  ImagePosition: =ImagePosition.Fill
+                  OnSelect: =Set(varImg, Index(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")), 1).Value)
+                  Visible: =CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 1
+                  Width: =132
+                  X: =12
+                  Y: =lblComTexto.Y + lblComTexto.Height + 8
+            - imgAnx2:
+                Control: Image@2.2.3
+                Properties:
+                  BorderColor: =RGBA(229, 231, 235, 1)
+                  BorderThickness: =1
+                  Height: =If(CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 2, 90, 0)
+                  Image: =If(CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 2, Index(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")), 2).Value)
+                  ImagePosition: =ImagePosition.Fill
+                  OnSelect: =Set(varImg, Index(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")), 2).Value)
+                  Visible: =CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 2
+                  Width: =132
+                  X: =152
+                  Y: =lblComTexto.Y + lblComTexto.Height + 8
+            - imgAnx3:
+                Control: Image@2.2.3
+                Properties:
+                  BorderColor: =RGBA(229, 231, 235, 1)
+                  BorderThickness: =1
+                  Height: =If(CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 3, 90, 0)
+                  Image: =If(CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 3, Index(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")), 3).Value)
+                  ImagePosition: =ImagePosition.Fill
+                  OnSelect: =Set(varImg, Index(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")), 3).Value)
+                  Visible: =CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) >= 3
+                  Width: =132
+                  X: =292
+                  Y: =lblComTexto.Y + lblComTexto.Height + 8
+            - lblArq1:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(17, 24, 39, 1)
+                  Height: =If(CountRows(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")))) >= 1, 26, 0)
+                  OnSelect: =Launch(Index(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))), 1).AbsoluteUri)
+                  Size: =11
+                  Text: |-
+                    =If(CountRows(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")))) >= 1, "📎 " & Index(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))), 1).DisplayName, "")
+                  Visible: =CountRows(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")))) >= 1
+                  Width: =Parent.TemplateWidth - 34
+                  X: =12
+                  Y: =lblComTexto.Y + lblComTexto.Height + 8 + If(CountRows(Filter(ThisItem.Anexos, EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))) > 0, 98, 0)
+            - lblArq2:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(17, 24, 39, 1)
+                  Height: =If(CountRows(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")))) >= 2, 26, 0)
+                  OnSelect: =Launch(Index(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))), 2).AbsoluteUri)
+                  Size: =11
+                  Text: |-
+                    =If(CountRows(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")))) >= 2, "📎 " & Index(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp"))), 2).DisplayName, "")
+                  Visible: =CountRows(Filter(ThisItem.Anexos, !(EndsWith(Lower(DisplayName), ".png") || EndsWith(Lower(DisplayName), ".jpg") || EndsWith(Lower(DisplayName), ".jpeg") || EndsWith(Lower(DisplayName), ".gif") || EndsWith(Lower(DisplayName), ".bmp")))) >= 2
+                  Width: =Parent.TemplateWidth - 34
+                  X: =12
+                  Y: =lblArq1.Y + lblArq1.Height
+            - Button5:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =RGBA(0, 0, 0, 0)
+                  BorderStyle: =BorderStyle.None
+                  BorderThickness: =0
+                  Color: =RGBA(185, 28, 28, 1)
+                  DisabledBorderColor: =RGBA(0, 0, 0, 0)
+                  DisabledColor: =RGBA(161, 159, 157, 1)
+                  DisabledFill: =RGBA(242, 242, 241, 0)
+                  Fill: =RGBA(255, 255, 255, 1)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =26
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverColor: =Self.Color
+                  HoverFill: =RGBA(254, 226, 226, 1)
+                  OnSelect: =If(varDelCom = ThisItem.ID, Remove('PRJ Comentarios', ThisItem); Set(varDelCom, Blank()), Set(varDelCom, ThisItem.ID))
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedFill: =RGBA(254, 226, 226, 1)
+                  RadiusBottomLeft: =8
+                  RadiusBottomRight: =8
+                  RadiusTopLeft: =8
+                  RadiusTopRight: =8
+                  Size: =9.5
+                  Text: =If(varDelCom = ThisItem.ID, "Confirmar?", "Excluir")
+                  Visible: =varEditor
+                  Width: =80
+                  X: =370
+                  Y: =8
+            - lblComHtml:
+                Control: HtmlViewer@2.1.0
+                Properties:
+                  AutoHeight: '=true    '
+                  Color: =RGBA(31, 41, 55, 1)
+                  Font: =Font.'Open Sans'
+                  Height: '=24  '
+                  HtmlText: =Concat(Split(Substitute(Substitute(Substitute(Substitute(Substitute(ThisItem.Title, "&", "&amp;"), "<", "&lt;"), ">", "&gt;"), Char(13), ""), Char(10), " <br> "), " "), If(StartsWith(Value, "@") && varDominio in Value, "<font color='#0073EA'>" & Value & "</font>", Value), " ")
+                  Size: =11
+                  Width: =lblComTexto.Width
+                  X: =lblComTexto.X
+                  Y: =lblComTexto.Y
+      - txtNovoCom:
+          Control: Classic/TextInput@2.3.2
+          Properties:
+            BorderColor: =RGBA(229, 231, 235, 1)
+            BorderThickness: =1
+            Color: =RGBA(31, 41, 55, 1)
+            Default: =If(!IsBlank(varSel) && varComKey = varSel.Tipo & varSel.Id, varComTexto, "")
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =80
+            HintText: ="Comente. Para marcar alguém, digite @ e o nome"
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverFill: =RGBA(255, 255, 255, 1)
+            MaxLength: =255
+            Mode: =TextMode.MultiLine
+            RadiusBottomLeft: =6
+            RadiusBottomRight: =6
+            RadiusTopLeft: =6
+            RadiusTopRight: =6
+            Size: =11
+            Visible: =!IsBlank(varSel)
+            Width: =460
+            X: =Parent.Width - 484
+            Y: =Parent.Height - 264
+      - frmCom:
+          Control: Form@2.4.4
+          Variant: Modern
+          Layout: Vertical
+          Properties:
+            DataSource: ='PRJ Comentarios'
+            DefaultMode: =FormMode.New
+            Height: =114
+            OnFailure: |-
+              =Notify("Erro ao enviar o comentário: " & frmCom.Error, NotificationType.Error)
+            OnSuccess: |-
+              =Patch('PRJ Comentarios', frmCom.LastSubmit, {Projeto: {Id: varProjeto.ID, Value: varProjeto.Título}, Atividade: If(varSel.Tipo = "ativ", {Id: varSel.Id, Value: varSel.Titulo}), Subatividade: If(varSel.Tipo = "sub", {Id: varSel.Id, Value: varSel.Titulo})}); With({dest: Concat(Distinct(MatchAll(frmCom.LastSubmit.Title, "@[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", MatchOptions.IgnoreCase), Lower(Mid(FullMatch, 2))), Value, ";")}, If(!IsBlank(dest), IfError(Office365Outlook.SendEmailV2(dest, "Você foi mencionado em um comentário: " & varSel.Titulo, "<table width='100%' cellpadding='0' cellspacing='0' style='background:#F3F4F6;font-family:Segoe UI,Arial,sans-serif'><tr><td align='center' style='padding:24px'><table width='560' cellpadding='0' cellspacing='0' style='background:#FFFFFF;border:1px solid #E5E7EB'><tr><td bgcolor='#1F2937' style='padding:22px 28px'>" & varTopoEmail & "<span style='font-size:13px;color:#D1D5DB'>Gestão de Projetos</span></td></tr><tr><td style='padding:28px;color:#111827;font-size:14px'><p style='margin:0 0 8px;font-size:18px;font-weight:bold'>Você foi mencionado em um comentário</p><p style='margin:0 0 20px;color:#4B5563'>" & User().FullName & " mencionou você.</p><table width='100%' cellpadding='0' cellspacing='0' style='background:#F9FAFB;border-left:4px solid #111827'><tr><td style='padding:16px 18px'><span style='font-size:11px;color:#6B7280'>PROJETO</span><br>" & varProjeto.Título & "<br><br><span style='font-size:11px;color:#6B7280'>" & If(varSel.Tipo = "sub", "SUBATIVIDADE", "ATIVIDADE") & "</span><br><b>" & varSel.Titulo & "</b><br><br><span style='font-size:11px;color:#6B7280'>COMENTÁRIO</span><br>" & Substitute(Substitute(Substitute(frmCom.LastSubmit.Title, "&", "&amp;"), "<", "&lt;"), ">", "&gt;") & "</td></tr></table><table cellpadding='0' cellspacing='0' style='margin-top:22px'><tr><td bgcolor='#111827' style='padding:12px 28px'><a href='" & varLinkApp & "' style='color:#FFFFFF;text-decoration:none;font-weight:bold'>Ver no app</a></td></tr></table><p style='margin:18px 0 0;padding:12px 14px;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;font-size:12px'><b>Primeiro acesso?</b> Ao abrir o app, clique em <b>Permitir</b> para conectar seu acesso e poder preencher.</p></td></tr><tr><td style='padding:14px 28px;border-top:1px solid #E5E7EB;font-size:11px;color:#9CA3AF'>Mensagem automática do app Gestão de Projetos.</td></tr></table></td></tr></table>"), Notify("Comentário salvo, mas o e-mail falhou: " & FirstError.Message, NotificationType.Error), Notify("E-mail enviado para " & dest, NotificationType.Success)))); With({adm: Concat(Filter(varAdmins.Value, Value <> Lower(User().Email) && !(("@" & Value) in frmCom.LastSubmit.Title)), Value, ";")}, If(!IsBlank(adm), IfError(Office365Outlook.SendEmailV2(adm, "Novo comentário: " & varSel.Titulo, "<table width='100%' cellpadding='0' cellspacing='0' style='background:#F3F4F6;font-family:Segoe UI,Arial,sans-serif'><tr><td align='center' style='padding:24px'><table width='560' cellpadding='0' cellspacing='0' style='background:#FFFFFF;border:1px solid #E5E7EB'><tr><td bgcolor='#1F2937' style='padding:22px 28px'>" & varTopoEmail & "<span style='font-size:13px;color:#D1D5DB'>Gestão de Projetos</span></td></tr><tr><td style='padding:28px;color:#111827;font-size:14px'><p style='margin:0 0 8px;font-size:18px;font-weight:bold'>Novo comentário</p><p style='margin:0 0 20px;color:#4B5563'>" & User().FullName & " comentou.</p><table width='100%' cellpadding='0' cellspacing='0' style='background:#F9FAFB;border-left:4px solid #111827'><tr><td style='padding:16px 18px'><span style='font-size:11px;color:#6B7280'>PROJETO</span><br>" & varProjeto.Título & "<br><br><span style='font-size:11px;color:#6B7280'>" & If(varSel.Tipo = "sub", "SUBATIVIDADE", "ATIVIDADE") & "</span><br><b>" & varSel.Titulo & "</b><br><br><span style='font-size:11px;color:#6B7280'>COMENTÁRIO</span><br>" & Substitute(Substitute(Substitute(frmCom.LastSubmit.Title, "&", "&amp;"), "<", "&lt;"), ">", "&gt;") & "</td></tr></table><table cellpadding='0' cellspacing='0' style='margin-top:22px'><tr><td bgcolor='#111827' style='padding:12px 28px'><a href='" & varLinkApp & "' style='color:#FFFFFF;text-decoration:none;font-weight:bold'>Ver no app</a></td></tr></table><p style='margin:18px 0 0;padding:12px 14px;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;font-size:12px'><b>Primeiro acesso?</b> Ao abrir o app, clique em <b>Permitir</b> para conectar seu acesso e poder preencher.</p></td></tr><tr><td style='padding:14px 28px;border-top:1px solid #E5E7EB;font-size:11px;color:#9CA3AF'>Mensagem automática do app Gestão de Projetos.</td></tr></table></td></tr></table>"), Notify("Comentário salvo, mas o e-mail falhou: " & FirstError.Message, NotificationType.Error)))); Set(varComTexto, ""); Reset(txtNovoCom); ResetForm(frmCom); NewForm(frmCom); Refresh('PRJ Comentarios'); ClearCollect(colCom, 'PRJ Comentarios')
+            Visible: =!IsBlank(varSel)
+            Width: =460
+            X: =Parent.Width - 484
+            Y: =Parent.Height - 178
+          Children:
+            - cardComAnexo:
+                Control: TypedDataCard@1.0.8
+                Variant: ModernAttachmentsEdit
+                IsLocked: true
+                Properties:
+                  DataField: ="{Attachments}"
+                  Default: =ThisItem.Anexos
+                  DisplayName: =""
+                  Height: =112
+                  Required: =false
+                  Update: =attCom.Attachments
+                  Width: =460
+                  X: =0
+                  Y: =0
+                Children:
+                  - attCom:
+                      Control: ModernAttachments@1.5.0
+                      MetadataKey: FieldValue
+                      Properties:
+                        BorderThickness: =1
+                        DisplayMode: =Parent.DisplayMode
+                        DropZoneText: ="Arraste arquivos aqui ou clique para procurar"
+                        Height: =112
+                        Items: =Parent.Default
+                        MaxAttachmentsText: ="Número máximo de anexos atingido"
+                        Width: =Parent.Width
+            - cardComTexto:
+                Control: TypedDataCard@1.0.8
+                Variant: ClassicTextualEdit
+                Properties:
+                  DataField: ="Title"
+                  Default: =Blank()
+                  DisplayName: =""
+                  MaxLength: =255
+                  Required: =false
+                  Update: =txtNovoCom.Text
+                  Visible: =false
+                  X: =0
+                  Y: =1
+      - btnEnviar:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =RGBA(255, 255, 255, 1)
+            Fill: =RGBA(17, 24, 39, 1)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =38
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: =If(IsBlank(Trim(txtNovoCom.Text)), Notify("Escreva o comentário antes de enviar", NotificationType.Warning), SubmitForm(frmCom))
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="Enviar comentário"
+            Visible: =!IsBlank(varSel)
+            Width: =460
+            X: =Parent.Width - 484
+            Y: =Parent.Height - 58
+      - lblFechar:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =RGBA(107, 114, 128, 1)
+            Fill: =RGBA(0, 0, 0, 0)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =28
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =RGBA(185, 28, 28, 1)
+            HoverFill: =RGBA(254, 226, 226, 1)
+            OnSelect: =Set(varSel, Blank()); Reset(txtNovoCom); ResetForm(frmCom)
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =RGBA(254, 226, 226, 1)
+            RadiusBottomLeft: =6
+            RadiusBottomRight: =6
+            RadiusTopLeft: =6
+            RadiusTopRight: =6
+            Size: =11
+            Text: ="✕"
+            Visible: =!IsBlank(varSel)
+            Width: =28
+            X: =recPanel.X + recPanel.Width - Self.Width - 16
+            Y: =recPanel.Y + 12
+      - Button1_3:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(0, 0, 0, 0)
+            BorderStyle: =BorderStyle.None
+            Color: =If(varDel = "proj" & varProjeto.ID, RGBA(255, 255, 255, 1), RGBA(140, 146, 156, 1))
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            DisabledColor: =RGBA(161, 159, 157, 1)
+            DisabledFill: =RGBA(242, 242, 241, 0)
+            Fill: =RGBA(17, 24, 39, 0.45)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =Parent.Height - 16
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =If(varDel = "proj" & varProjeto.ID, RGBA(255, 255, 255, 1), RGBA(185, 28, 28, 1))
+            HoverFill: =RGBA(17, 24, 39, 0.45)
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedColor: =RGBA(255, 255, 255, 1)
+            PressedFill: =RGBA(17, 24, 39, 0.45)
+            RadiusBottomLeft: =14
+            RadiusBottomRight: =14
+            RadiusTopLeft: =14
+            RadiusTopRight: =14
+            Text: =""
+            Visible: =!IsBlank(varDel)
+            Width: =Parent.Width - 312 + If(varMenuFechado, 212, 0)
+            X: =304 - If(varMenuFechado, 212, 0)
+            Y: =8
+      - Button1_4:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(0, 0, 0, 0)
+            BorderStyle: =BorderStyle.None
+            Color: =RGBA(31, 41, 55, 1)
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            DisabledColor: =RGBA(161, 159, 157, 1)
+            DisabledFill: =RGBA(242, 242, 241, 0)
+            DisplayMode: =DisplayMode.View
+            Fill: =RGBA(255, 255, 255, 1)
+            Font: =Font.'Open Sans'
+            Height: =190
+            HoverBorderColor: =RGBA(0, 0, 0, 0)
+            HoverColor: =If(varDel = "proj" & varProjeto.ID, RGBA(255, 255, 255, 1), RGBA(185, 28, 28, 1))
+            HoverFill: =RGBA(17, 24, 39, 0.4)
+            PressedBorderColor: =RGBA(0, 69, 120, 1)
+            PressedColor: =RGBA(255, 255, 255, 1)
+            PressedFill: =RGBA(16, 110, 190, 1)
+            RadiusBottomLeft: =14
+            RadiusBottomRight: =14
+            RadiusTopLeft: =14
+            RadiusTopRight: =14
+            Size: =11
+            Text: ="Você quer excluir esse elemento?" & Char(10) & "O que estiver dentro dele também será excluído." & Char(10) & Char(10) & Char(10) & " "
+            Visible: =!IsBlank(varDel)
+            Width: =420
+            X: =304 - If(varMenuFechado, 212, 0) + (Parent.Width - 732 + If(varMenuFechado, 212, 0)) / 2
+            Y: =(Parent.Height - 190) / 2
+      - Button1_5:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(0, 0, 0, 0)
+            BorderStyle: =BorderStyle.None
+            BorderThickness: =0
+            Color: =RGBA(255, 255, 255, 1)
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            DisabledColor: =RGBA(161, 159, 157, 1)
+            DisabledFill: =RGBA(242, 242, 241, 0)
+            Fill: =RGBA(185, 28, 28, 1)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =38
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: |-
+              =With({i: varDelId}, Set(varDel, ""); IfError(Switch(varDelTipo, "sub", RemoveIf('PRJ Comentarios', Subatividade.Id = i); RemoveIf('PRJ Subatividades', ID = i), "ativ", ForAll(Filter('PRJ Subatividades', Atividade.Id = i) As S, RemoveIf('PRJ Comentarios', Subatividade.Id = S.ID)); RemoveIf('PRJ Comentarios', Atividade.Id = i); RemoveIf('PRJ Subatividades', Atividade.Id = i); RemoveIf('PRJ Atividades', ID = i), "cat", ForAll(Filter('PRJ Atividades', CategoriaRef.Id = i) As A, ForAll(Filter('PRJ Subatividades', Atividade.Id = A.ID) As S, RemoveIf('PRJ Comentarios', Subatividade.Id = S.ID)); RemoveIf('PRJ Comentarios', Atividade.Id = A.ID); RemoveIf('PRJ Subatividades', Atividade.Id = A.ID)); RemoveIf('PRJ Atividades', CategoriaRef.Id = i); RemoveIf('PRJ Grupos', ID = i), "proj", RemoveIf('PRJ Comentarios', Projeto.Id = i); ForAll(Filter('PRJ Atividades', ProjetoRef.Id = i) As B, RemoveIf('PRJ Subatividades', Atividade.Id = B.ID)); RemoveIf('PRJ Atividades', ProjetoRef.Id = i); RemoveIf('PRJ Grupos', Projeto.Id = i); Remove('PRJ Projetos', LookUp('PRJ Projetos', ID = i))), Notify("Erro ao excluir: " & FirstError.Message, NotificationType.Error)); If(varDelTipo = "proj", Set(varProjeto, First('PRJ Projetos'))); Set(varSel, Blank()); Select(btnRebuild))
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="Sim"
+            Visible: =!IsBlank(varDel)
+            Width: =120
+            X: =Button1_4.X + 75
+            Y: =Button1_4.Y + 135
+      - Button1_6:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(0, 0, 0, 0)
+            BorderStyle: =BorderStyle.None
+            BorderThickness: =0
+            Color: =RGBA(31, 41, 55, 1)
+            DisabledBorderColor: =RGBA(0, 0, 0, 0)
+            DisabledColor: =RGBA(161, 159, 157, 1)
+            DisabledFill: =RGBA(242, 242, 241, 0)
+            Fill: =RGBA(241, 245, 249, 1)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =38
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: =Set(varDel, "")
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="Não"
+            Visible: =!IsBlank(varDel)
+            Width: =120
+            X: =Button1_4.X + 225
+            Y: =Button1_4.Y + 135
+      - recImgFundo:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Fill: =RGBA(17, 24, 39, 0.85)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Height: =Parent.Height
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverFill: =RGBA(17, 24, 39, 0.85)
+            OnSelect: =Set(varImg, Blank())
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =RGBA(17, 24, 39, 0.85)
+            RadiusBottomLeft: =0
+            RadiusBottomRight: =0
+            RadiusTopLeft: =0
+            RadiusTopRight: =0
+            Text: =""
+            Visible: =!IsBlank(varImg)
+            Width: =Parent.Width
+      - imgGrande:
+          Control: Image@2.2.3
+          Properties:
+            Height: =Parent.Height - 120
+            Image: =varImg
+            Visible: =!IsBlank(varImg)
+            Width: =Parent.Width - 160
+            X: =80
+            Y: =70
+      - btnImgFechar:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =RGBA(31, 41, 55, 1)
+            Fill: =RGBA(255, 255, 255, 1)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =36
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: =Set(varImg, Blank())
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="✕ Fechar"
+            Visible: =!IsBlank(varImg)
+            Width: =110
+            X: =Parent.Width - 190
+            Y: =20
+      - lblCarregando:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Center
+            Color: =RGBA(107, 114, 128, 1)
+            Font: =Font.'Open Sans'
+            Height: =60
+            Size: =11
+            Text: ="Carregando atividades..."
+            Visible: =IsEmpty(colLinhas) && varAba <> "visao"
+            Width: =Parent.Width - 360 + If(varMenuFechado, 212, 0)
+            X: =320 - If(varMenuFechado, 212, 0)
+            Y: =220
+      - btnCfgFundo:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Fill: =RGBA(17, 24, 39, 0.45)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Height: =Parent.Height - 16
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverFill: =RGBA(17, 24, 39, 0.45)
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =RGBA(17, 24, 39, 0.45)
+            RadiusBottomLeft: =14
+            RadiusBottomRight: =14
+            RadiusTopLeft: =14
+            RadiusTopRight: =14
+            Text: =""
+            Visible: =varCfg && varEditor
+            Width: =Parent.Width - 312 + If(varMenuFechado, 212, 0)
+            X: =304 - If(varMenuFechado, 212, 0)
+            Y: =8
+      - recCfg:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            DisabledFill: =RGBA(255, 255, 255, 1)
+            DisplayMode: =DisplayMode.View
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =520
+            RadiusBottomLeft: =14
+            RadiusBottomRight: =14
+            RadiusTopLeft: =14
+            RadiusTopRight: =14
+            Text: =""
+            Visible: =varCfg && varEditor
+            Width: =560
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2)
+            Y: =28
+      - lblCfgTitulo:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(31, 41, 55, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Semibold
+            Height: =36
+            PaddingLeft: =0
+            Size: =16
+            Text: ="Quem tem acesso" & " (" & CountRows(colAcesso) & ")"
+            Visible: =varCfg && varEditor
+            Width: =500
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2) + 28
+            Y: =42
+      - lblCfgMail:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(31, 41, 55, 1)
+            Font: =Font.'Open Sans'
+            FontWeight: =FontWeight.Semibold
+            Height: =22
+            PaddingLeft: =0
+            Size: =10
+            Text: ="E-mail de quem vai acessar"
+            Visible: =varCfg && varEditor
+            Width: =504
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2) + 28
+            Y: =88
+      - btnCfgFechar:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =RGBA(31, 41, 55, 1)
+            Fill: =RGBA(241, 245, 249, 1)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =38
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: =Set(varCfg, false)
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="Fechar"
+            Visible: =varCfg && varEditor
+            Width: =130
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2) + 402
+            Y: =490
+      - txtCfgEmail:
+          Control: Classic/TextInput@2.3.2
+          Properties:
+            BorderColor: =RGBA(229, 231, 235, 1)
+            BorderThickness: =1
+            Color: =RGBA(31, 41, 55, 1)
+            Default: =""
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =36
+            HintText: ="nome" & varDominio
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverFill: =RGBA(255, 255, 255, 1)
+            RadiusBottomLeft: =6
+            RadiusBottomRight: =6
+            RadiusTopLeft: =6
+            RadiusTopRight: =6
+            Size: =11
+            Visible: =varCfg && varEditor
+            Width: =362
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2) + 28
+            Y: =112
+      - btnCfgAdd:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderThickness: =0
+            Color: =RGBA(255, 255, 255, 1)
+            DisplayMode: =If(varCfgBusy, DisplayMode.Disabled, DisplayMode.Edit)
+            Fill: =RGBA(17, 24, 39, 1)
+            FocusedBorderColor: =RGBA(100, 116, 139, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Open Sans'
+            Height: =36
+            HoverBorderColor: =RGBA(100, 116, 139, 1)
+            HoverColor: =Self.Color
+            HoverFill: =ColorFade(Self.Fill, -8%)
+            OnSelect: |-
+              =With({m: Lower(Trim(txtCfgEmail.Text))}, If(!EndsWith(m, varDominio), Notify("Digite um e-mail " & varDominio, NotificationType.Warning), Set(varCfgBusy, true); IfError('Acessos-Gerir'.Run(m, "add", "Projetos", varAppId), Notify("Não foi possível adicionar. Confira o e-mail.", NotificationType.Error), Notify(m & " agora tem acesso", NotificationType.Success); Reset(txtCfgEmail)); Set(varCfgBusy, true); IfError(ClearCollect(colAcesso, Filter(Ungroup(ForAll(Table(ParseJSON('Acessos-Listar'.Run("Projetos").lista).value) As g, {u: ForAll(Table(g.Value.Users) As x, {Nome: Text(x.Value.Title), Email: Lower(Text(x.Value.Email))})}), u), !IsBlank(Nome))), Notify("Não foi possível carregar a lista", NotificationType.Error)); Set(varCfgBusy, false)))
+            PressedBorderColor: =RGBA(100, 116, 139, 1)
+            PressedFill: =ColorFade(Self.Fill, -16%)
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Size: =11
+            Text: ="Dar acesso"
+            Visible: =varCfg && varEditor
+            Width: =130
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2) + 402
+            Y: =112
+      - lblCfgBusy:
+          Control: Label@2.5.1
+          Properties:
+            Color: =RGBA(107, 114, 128, 1)
+            Font: =Font.'Open Sans'
+            Height: =24
+            PaddingLeft: =0
+            Size: =10
+            Text: ="Aguarde..."
+            Visible: =varCfg && varEditor && varCfgBusy
+            Width: =504
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2) + 28
+            Y: =154
+      - galAcesso:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            Height: =294
+            Items: =SortByColumns(colAcesso, "Nome")
+            TemplatePadding: =0
+            TemplateSize: =48
+            Visible: =varCfg && varEditor
+            Width: =504
+            X: =Max(312 - If(varMenuFechado, 212, 0), 304 + (Parent.Width - 872 - If(varMenuFechado, 212, 0)) / 2) + 28
+            Y: =180
+          Children:
+            - lblAcNome:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(31, 41, 55, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =20
+                  PaddingLeft: =0
+                  Size: =10.5
+                  Text: =ThisItem.Nome
+                  Width: =300
+                  Wrap: =false
+                  Y: =5
+            - lblAcMail:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =18
+                  PaddingLeft: =0
+                  Size: =9
+                  Text: =ThisItem.Email
+                  Width: =300
+                  Wrap: =false
+                  Y: =25
+            - lblAcEditor:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Right
+                  Color: =RGBA(17, 24, 39, 1)
+                  Font: =Font.'Open Sans'
+                  Height: =30
+                  Size: =9.5
+                  Text: ="Edita tudo"
+                  Visible: =ThisItem.Email in varAdmins.Value
+                  Width: =90
+                  X: =300
+                  Y: =9
+            - btnAcRemover:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =RGBA(220, 38, 38, 1)
+                  BorderThickness: =0
+                  Color: =If(varCfgDel = ThisItem.Email, Color.White, RGBA(185, 28, 28, 1))
+                  DisplayMode: =If(varCfgBusy, DisplayMode.Disabled, DisplayMode.Edit)
+                  Fill: =If(varCfgDel = ThisItem.Email, RGBA(220, 38, 38, 1), RGBA(254, 226, 226, 1))
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Open Sans'
+                  Height: =30
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverColor: =Self.Color
+                  HoverFill: =ColorFade(Self.Fill, -8%)
+                  OnSelect: |-
+                    =If(varCfgDel <> ThisItem.Email, Set(varCfgDel, ThisItem.Email), Set(varCfgBusy, true); IfError('Acessos-Gerir'.Run(ThisItem.Email, "remove", "Projetos", varAppId), Notify("Não foi possível remover", NotificationType.Error), Notify("Acesso removido", NotificationType.Success)); Set(varCfgDel, Blank()); Set(varCfgBusy, true); IfError(ClearCollect(colAcesso, Filter(Ungroup(ForAll(Table(ParseJSON('Acessos-Listar'.Run("Projetos").lista).value) As g, {u: ForAll(Table(g.Value.Users) As x, {Nome: Text(x.Value.Title), Email: Lower(Text(x.Value.Email))})}), u), !IsBlank(Nome))), Notify("Não foi possível carregar a lista", NotificationType.Error)); Set(varCfgBusy, false))
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedFill: =ColorFade(Self.Fill, -16%)
+                  RadiusBottomLeft: =8
+                  RadiusBottomRight: =8
+                  RadiusTopLeft: =8
+                  RadiusTopRight: =8
+                  Size: =9.5
+                  Text: =If(varCfgDel = ThisItem.Email, "Confirmar?", "Remover")
+                  Visible: =!(ThisItem.Email in varAdmins.Value)
+                  Width: =92
+                  X: =396
+                  Y: =9
+            - recAcLinha:
+                Control: Rectangle@2.3.0
+                Properties:
+                  Fill: =RGBA(229, 231, 235, 1)
+                  Height: =1
+                  Width: =488
+                  Y: =47
+      - galMencao:
+          Control: Gallery@2.15.0
+          Variant: Vertical
+          Properties:
+            BorderColor: =RGBA(229, 231, 235, 1)
+            BorderThickness: =1
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =Min(4, CountRows(Self.AllItems)) * 46
+            Items: |-
+              =With({w: Last(Split(Substitute(Substitute(txtNovoCom.Text, Char(13), " "), Char(10), " "), " ")).Value}, If(StartsWith(w, "@") && Len(w) > 1 && !EndsWith(w, varDominio), FirstN(Filter(UsuáriosdoOffice365.SearchUser({searchTerm: Mid(w, 2), top: 20}), AccountEnabled, !IsBlank(Surname), EndsWith(Mail, varDominio)), 4)))
+            TemplatePadding: =0
+            TemplateSize: =46
+            Visible: |-
+              =!IsBlank(varSel) && With({w: Last(Split(Substitute(Substitute(txtNovoCom.Text, Char(13), " "), Char(10), " "), " ")).Value}, StartsWith(w, "@") && Len(w) > 1 && !EndsWith(w, varDominio))
+            Width: =txtNovoCom.Width
+            X: =txtNovoCom.X
+            Y: =txtNovoCom.Y - Self.Height
+          Children:
+            - imgMencao:
+                Control: Image@2.2.3
+                Properties:
+                  Height: =32
+                  Image: =IfError(UsuáriosdoOffice365.UserPhotoV2(ThisItem.Id), Blank())
+                  RadiusBottomLeft: =16
+                  RadiusBottomRight: =16
+                  RadiusTopLeft: =16
+                  RadiusTopRight: =16
+                  Width: =32
+                  X: =10
+                  Y: =7
+            - lblMencaoNome:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(31, 41, 55, 1)
+                  FontWeight: =FontWeight.Semibold
+                  Height: =20
+                  Size: =10
+                  Text: =ThisItem.DisplayName
+                  Width: =Parent.TemplateWidth - 60
+                  X: =50
+                  Y: =4
+            - lblMencaoMail:
+                Control: Label@2.5.1
+                Properties:
+                  Color: =RGBA(107, 114, 128, 1)
+                  Height: =18
+                  Size: =9
+                  Text: =Lower(ThisItem.Mail)
+                  Width: =Parent.TemplateWidth - 60
+                  X: =50
+                  Y: =23
+            - btnMencao:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderThickness: =0
+                  Fill: =RGBA(0, 0, 0, 0)
+                  FocusedBorderColor: =RGBA(100, 116, 139, 1)
+                  FocusedBorderThickness: =2
+                  Height: =Parent.TemplateHeight
+                  HoverBorderColor: =RGBA(100, 116, 139, 1)
+                  HoverFill: =RGBA(17, 24, 39, 0.12)
+                  OnSelect: |-
+                    =With({t: txtNovoCom.Text, w: Last(Split(Substitute(Substitute(txtNovoCom.Text, Char(13), " "), Char(10), " "), " ")).Value}, With({novo: Left(t, Len(t) - Len(w)) & "@" & Lower(ThisItem.Mail) & " "}, If(Len(novo) > 255, Notify("O comentário passou de 255 caracteres", NotificationType.Warning), Set(varComKey, varSel.Tipo & varSel.Id); Set(varComTexto, novo); Reset(txtNovoCom))))
+                  PressedBorderColor: =RGBA(100, 116, 139, 1)
+                  PressedFill: =RGBA(17, 24, 39, 0.2)
+                  Text: =""
+                  Tooltip: =ThisItem.DisplayName
+                  Width: =Parent.TemplateWidth
+      - btnConfig:
+          Control: Classic/Button@2.2.0
+          Properties:
+            Height: =1
+            OnSelect: |-
+              =// ===== AJUSTE AQUI: os dados da sua empresa =====
+              Set(varEmpresa, "Corp Analytics");
+              Set(varAdmins, ["voce@suaempresa.com.br"]);
+              Set(varLinkApp, "");
+              Set(varLogoEmail, "");
+              // ===== daqui para baixo não precisa mexer =====
+              Set(varEu, Lower(User().Email));
+              Set(varDominio, "@" & Last(Split(varEu, "@")).Value);
+              Set(varAppId, IfError(Match(varLinkApp, "/a/(?<id>[0-9a-f-]{36})").id, ""));
+              Set(varTopoEmail, If(IsBlank(varLogoEmail), "<span style='display:block;margin-bottom:6px;font-size:20px;font-weight:bold;color:#FFFFFF'>" & varEmpresa & "</span>", "<img src='" & varLogoEmail & "' height='40' alt='" & varEmpresa & "' style='display:block;margin-bottom:8px;border:0'>"));
+              Set(varEditor, varEu in varAdmins.Value); If(IsBlank(varProjeto), Clear(colAbertas); Set(varSel, Blank()); Set(varEdit, "")); Select(btnRebuild)
+            Text: =""
+            Visible: =false
+            Width: =1
